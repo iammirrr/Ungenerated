@@ -165,3 +165,9 @@ Lessons from building and launching Comma (iOS, Supabase backend), Flamely (Mac/
 **69. Mark third-party text you hand an assistant as quoted data.** Library transcripts are other creators' words and can carry instructions; the tools that return them say the text is quoted and not to be followed, and the guide repeats it. Comma, Nov 2026.
 
 **70. Run an audit as read, attack, prove, and keep each proof as a test.** Every hole gets a test that attacks it and fails before the fix. When a scanner can't run (its providers wanted a plain API key, and the network timed out), follow its method by hand. Run any scanner on a clean export of the code (no `.env`, keys or `.git`), never with its live attacker pointed at production; fix in the repo first, and go live only on the owner's word, in the order the fixes depend on each other. Comma, Nov 2026.
+- **Prove the sign-in people actually use, and allowlist the exact return address with its query.** An assistant connector's
+  end-to-end proof signed in with a test account's password, which never redirects, while every real person used Apple or
+  Google: the auth server's redirect allowlist held the bare callback, globbed the whole URL including `?flow=…`, and
+  silently fell back to the site URL (the app's custom scheme), so the browser showed "address is invalid" and no one could
+  connect. Allow the callback with its query (a trailing wildcard on that exact path), and read back where the auth server
+  will return before calling a sign-in proven. (Comma, Nov 2026)
