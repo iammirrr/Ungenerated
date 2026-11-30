@@ -239,3 +239,7 @@ are examples only.
 - **An empty state teaches in two lines, and the character can say them:** it hops down, the text steps aside while it
   speaks, then it goes home. Once per state, sent home if the person switches away, never with Reduce Motion. (Comma, Nov
   2026)
+- **A web button presses on a short eased transition, never an instant snap.** `:active { transform: scale(.97) }` with
+  no transition jumps the moment a finger lands and jumps back, which reads as jitter on a phone; give it about 0.14 s
+  ease-out both ways. A line that appears later (a hint, a status) keeps its space from the start, so nothing below it
+  moves. (Comma, Nov 2026)

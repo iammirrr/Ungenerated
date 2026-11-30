@@ -266,3 +266,9 @@ screenshot and trailer lessons is in `references/screenshots-lessons.md` and `re
 - **After launch, batch updates every couple of weeks.** Test fixes on TestFlight as they come, and send one update about
   every two weeks rather than one a day: frequent tiny updates read as an unstable app and each one restarts review.
   Release the first update with what testers proved, on a date set in advance. (Comma, Nov 2026)
+- **Launch day, sweep every public page for pre-launch words.** Comma's website still said "Join the waitlist" five days
+  after the app went live, so people and AI assistants read it as unreleased. Every button becomes the store link, and
+  the site welcomes AI crawlers: an `llms.txt` that says plainly what the app is, who it's for, the price and the store
+  link; a `robots.txt` that allows everyone with the sitemap; the app's `MobileApplication` JSON-LD. Check that
+  Cloudflare's "Block AI bots" and Bot Fight Mode aren't turning AI crawlers away (fetch the page with GPTBot's and
+  ClaudeBot's user agents). (Comma, Nov 2026)

@@ -1014,3 +1014,10 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   actually press, never a paragraph. "WE CAN MAKE IT 100x better" (Comma, Nov 2026)
 - **Save the celebration for the moment the server proves the connection,** and let the mascot become the app's end of
   the link instead of standing beside it as a second character. (Comma, Nov 2026)
+- **On a phone, a sign-in or consent page's deciding button never needs a scroll.** Pin Allow and Don't allow to the
+  bottom while the account card, the permissions and the warnings scroll above them. "I have to scroll to see the allow"
+  (Comma, Nov 2026)
+- **What an assistant saves into the app announces itself on the phone.** One push per save, named by the connection's
+  verified origin ("ChatGPT saved a script"), never by the name an app gives itself, sent even in quiet hours because the
+  person is using the assistant right then; a tap opens the list it landed in, and an open app refreshes at once. It
+  replaces a usage dashboard nobody asked for. (Comma, Nov 2026)
