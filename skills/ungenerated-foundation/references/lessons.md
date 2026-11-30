@@ -156,6 +156,11 @@ exact looks are examples only; the rule is what transfers.
 - **Name an option by what the person gets, not by how the app makes it.** A choice labelled with its
   mechanism (the AI writes three drafts) confused the owner; it became the kind of video they want,
   and the several takes appear after. (Comma, Nov 2026)
+- **A row of choices says what each one makes.** Genre chips under a bare label (Story, How-to, Opinion, Comparison)
+  meant nothing to the app's own owner: "What do you mean by that? ... I don't know what the hell is this." Either the
+  choices say what the person will do ("Tell a story", "Teach how", "Give your take"), or the picked one says in one
+  plain line what it makes, or every choice carries its line; a 12-year-old should get it on first read. Show the
+  ways side by side before choosing one. (Comma, Nov 2026)
 
 ## Research
 

@@ -154,3 +154,18 @@ it came from. Comma's own look (its palette, its clapperboard character) appears
 43. **A share or app row in a store screenshot draws only your own app's icon.** Other companies' app icons stay out
     even as their original artwork: a share-sheet row with four messaging and notes apps held a screenshot back from
     the listing (Guidelines 5.2.1 and 2.3.10), and the fix draws the app's own icon alone. (Comma, Nov 2026)
+
+## Painting from the terminal
+
+44. **Codex can paint the whole set from the command line, one picture per run.** Its built-in image generation
+    works headless: `codex exec "<style prompt> Subject: <one line>" -i <reference 1> -i <reference 2>`, with the
+    prompt before the `-i` options (they take several values and swallow a prompt after them) and stdin closed
+    (`< /dev/null`), or it sits waiting for input. Ask it in the same run to save to an exact path and check with
+    Pillow that the corners are truly transparent. About a minute and a half each; run them in sequence in the
+    background while the board work goes on, and review a contact sheet on light and dark before importing.
+    "Claude Code uses Codex CLI to call that out and then retrieve that" (Comma, Nov 2026)
+45. **A settings page that should pop wears the objects themselves.** Each row's picture sits at about 30 pt with no
+    grey well behind it, the character stands on a painted ground at the top of the page, and the destructive row
+    (delete the account) stays plain red words with no picture, on its own. Take another app's way of working (an
+    image model, one style prompt, small scene elements, a ground), never its look or palette. "I really like the
+    Pip's ... it can create clouds, it can create all these little elements that make things pop" (Comma, Nov 2026)

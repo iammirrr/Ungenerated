@@ -341,6 +341,12 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   own permissions, the exact endpoint the app calls, a call with no session that must be refused, then the account
   and every row gone (18-21 s) with the deletion record kept. List every table that holds a user id and doesn't
   cascade from the account. "MAKE 100% SURE ACCOUNT DELTEION AND ALL THE STUFF IS WROKING" (Comma, Nov 2026)
+- **Ask about an AI's result at its end, once.** The owner wanted people who had read a whole AI-written script to
+  report a problem or give feedback that reaches him, not a button at the top among the tools: "after [they] read
+  [the] full script, people can report a problem or give feedback ... for me ... to check it out." Put it after the
+  last line, quiet (an end mark with Report a problem and Give feedback, or Good / Not quite that opens in place
+  with what was off), send it to the private feedback list with the result attached, and never ask again on the
+  same result. The store's report-the-AI path stays in the menu. (Comma, Nov 2026)
 
 ## The app's own screens and AI writing
 
@@ -960,6 +966,13 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   Copy link); say "connected" only once the account really lists a new connection, checked when they come back; and keep
   one place in Settings to see, disconnect and add assistants. Prove it end to end with a scripted sign-in on a test
   account, then once with the owner's own. (Comma, Nov 2026)
+- **When an assistant can only be connected on a computer, the phone screen shows the computer.** The phone-only
+  connect flow earned "That is pretty fucking good"; the same screen for the assistants that need a computer did
+  not ("I do not like the screen ... show me before making that"). Keep what worked (the device playing what
+  happens, the path drawn as the buttons they'll press there, one button, a real celebration) and make "on a
+  computer" visible: a laptop where the phone was, one short address to open there, or a code on the computer's
+  sign-in page that the signed-in phone scans (the way messaging apps link their web version). Offer them side by
+  side, beside today's screen, before building any. (Comma, Nov 2026)
 
 ## Foldables
 
