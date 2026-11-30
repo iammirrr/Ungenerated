@@ -970,3 +970,6 @@ disagreed, the newer one is here and the condition is said. Best first within ea
 - **When the platform gives no point sizes for its chrome, measure the maker's own device art** (the camera hole set the
   side rail's width), then check every screen automatically for content under the rail, controls across the fold, and
   buttons cut off by the shorter height, closed and open. (Comma, Nov 2026)
+- **A notice rests above whatever is docked at the bottom** (a primary button, the keyboard, the tab bar): each docked bar
+  reports its top edge and the newest screen wins; never a fixed bottom offset. A "1 request used" notice sat on the
+  Request button for two seconds. (Comma, Nov 2026)

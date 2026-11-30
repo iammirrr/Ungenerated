@@ -232,3 +232,10 @@ are examples only.
 - **While AI works, everything else steps back.** The glow on the writing is the only thing moving; the other choices
   fade back until it's done. "Others options should fade here ... it needs to show that, okay, it's writing" (Comma,
   Nov 2026)
+- **Make the list-to-detail hero literal.** The tapped tile becomes the next screen and shrinks back into the same tile,
+  scrolled as it was; give each source an id that names its row, since one item can sit in two rows; a plain list row just
+  pushes. Fall back to the normal push on older systems and with Reduce Motion. "GO IN GOLBIN MODE AND MAKE SOME CREAZY
+  APPDESIGN ADJUSTEMTNS" (Comma, Nov 2026)
+- **An empty state teaches in two lines, and the character can say them:** it hops down, the text steps aside while it
+  speaks, then it goes home. Once per state, sent home if the person switches away, never with Reduce Motion. (Comma, Nov
+  2026)

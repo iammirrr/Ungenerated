@@ -324,3 +324,5 @@ exact looks are examples only; the rule is what transfers.
   sent, asked wherever they cancel, honest dates on the offer, once per person), do it on the board and in the app in
   the same round, decide the small questions yourself, and show the finished thing, not another set of options.
   (Comma, Nov 2026)
+- **Show progress as the thing's own shape, never "n of m":** a script's beats as segments sized by their words, a week as
+  seven dots. (Comma, Nov 2026)
