@@ -973,3 +973,25 @@ disagreed, the newer one is here and the condition is said. Best first within ea
 - **A notice rests above whatever is docked at the bottom** (a primary button, the keyboard, the tab bar): each docked bar
   reports its top edge and the newest screen wins; never a fixed bottom offset. A "1 request used" notice sat on the
   Request button for two seconds. (Comma, Nov 2026)
+
+## Foldables and big displays (a two-page display with a system rail, Nov 2026)
+
+- **Audit every screen in every state by picture, not by script.** A geometry check (nothing under the rail, nothing
+  across the fold, nothing cut) passed with zero findings while the owner saw "hundreds of issues": padding, seams,
+  lines. Shoot every screen alone in each display state, tile them, and look at every one, from the screen's own purpose.
+- **A sticky footer runs edge to edge in the page's own paper.** A footer band as wide as the content column paints a
+  rectangle over the background pattern (visible edges left and right) and a different colour on white pages. Make it
+  full-bleed (negative margins equal to the page's padding), fade it in over 24 to 32 pt, and give it the page's paper.
+- **Popups open over the real screens, never over a stand-in.** A phone popup often draws its own quiet copy of the screen
+  behind it; on a two-page display that copy sits blurred beside the real page. Present the popup over the live pages:
+  one dim over the whole display, the sheet in the middle of the content area with every corner round.
+- **Centre overlays on the content, not the display.** With a system rail on one side, an alert centred on the display
+  sits off-centre against everything else. Centre on the content column.
+- **Two backgrounds never meet in a hard line at the fold.** A sky on one page fades in from the fold; a white page lying
+  beside a cream one gets a soft paper edge; a flow that is all sky (cancelling, an offer) takes the whole display.
+- **Strips that scroll sideways fade where they're cut** (at the rail, at the fold), never a straight slice through a tile.
+- **The fold is barely drawn.** On the device it is flat when fully open; a drawn groove reads as a line through every
+  screen. One faint 1 pt shade at most.
+- **Writing on a two-page display is a book.** Both pages are the same paper, the text runs down the left page and on to
+  the right, and the next two pages come with a page turn (the right page lifts at the fold and lands on the left, shaded
+  as it rises). Tools stand in the outer margins and under the pages, never between them.
