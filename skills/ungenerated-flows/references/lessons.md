@@ -571,6 +571,11 @@ disagreed, the newer one is here and the condition is said. Best first within ea
 - **Nothing the person made or paid for disappears on Back or "another way".** A pasted draft survives Back; a second AI
   version sits beside the first, never in its place. "Is the data safe? ... it doesn't mean that you delete the one that
   he spent credit on" (Comma, Nov 2026)
+- **Back from where a multi-step sheet sent you lands on the step that sent you.** When a sheet closes into a page (pick an
+  example, a blank page), Back past that page reopens the sheet on the step that asked, with every answer still there;
+  a blank page left untouched becomes the draft again. Closing the sheet on purpose says where the work went ("Saved
+  to Drafts"). The data being safe in a list is not enough: if the person can't see it, to them it vanished. "I click
+  back, it vanishes everything that I said ... it should bring back to that specific point" (Comma, Nov 2026)
 - **An AI that writes on its own learns from many examples and copies none.** With no example chosen, write one strong
   original draft in the format the person picked, drawing on the structure of several examples, and say which format it
   used. Three drafts that each follow one creator read as copying. "It should learn from them ... it should not copy
