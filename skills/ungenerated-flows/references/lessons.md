@@ -995,3 +995,8 @@ disagreed, the newer one is here and the condition is said. Best first within ea
 - **Writing on a two-page display is a book.** Both pages are the same paper, the text runs down the left page and on to
   the right, and the next two pages come with a page turn (the right page lifts at the fold and lands on the left, shaded
   as it rises). Tools stand in the outer margins and under the pages, never between them.
+- **A connect screen sells the connection with the real result:** play what it does on a phone, ending in the app's own
+  real parts (the row that lands among the person's own rows), and show the steps after the tap as the buttons they'll
+  actually press, never a paragraph. "WE CAN MAKE IT 100x better" (Comma, Nov 2026)
+- **Save the celebration for the moment the server proves the connection,** and let the mascot become the app's end of
+  the link instead of standing beside it as a second character. (Comma, Nov 2026)
