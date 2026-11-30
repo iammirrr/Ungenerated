@@ -955,3 +955,13 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   Copy link); say "connected" only once the account really lists a new connection, checked when they come back; and keep
   one place in Settings to see, disconnect and add assistants. Prove it end to end with a scripted sign-in on a test
   account, then once with the owner's own. (Comma, Nov 2026)
+
+## Foldables
+
+- **On a foldable, the open screen's trailing page is exactly the closed screen, same size and place; opening only adds a
+  leading page** (the level above, or what they work from: the desk of scripts, the wall of reels, the reel beside the
+  script), so folding loses nothing and never stretches the phone. "ALSO WE NEED TO DESIGN IT FOR DUO AS WELL" (Comma,
+  Nov 2026)
+- **When the platform gives no point sizes for its chrome, measure the maker's own device art** (the camera hole set the
+  side rail's width), then check every screen automatically for content under the rail, controls across the fold, and
+  buttons cut off by the shorter height, closed and open. (Comma, Nov 2026)
