@@ -984,7 +984,8 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   full-bleed (negative margins equal to the page's padding), fade it in over 24 to 32 pt, and give it the page's paper.
 - **Popups open over the real screens, never over a stand-in.** A phone popup often draws its own quiet copy of the screen
   behind it; on a two-page display that copy sits blurred beside the real page. Present the popup over the live pages:
-  one dim over the whole display, the sheet in the middle of the content area with every corner round.
+  one dim over the whole display, the sheet on the page the thing it's about is on, every corner round. Never centre it
+  across the fold: its buttons land in the crease.
 - **Centre overlays on the content, not the display.** With a system rail on one side, an alert centred on the display
   sits off-centre against everything else. Centre on the content column.
 - **Two backgrounds never meet in a hard line at the fold.** A sky on one page fades in from the fold; a white page lying
