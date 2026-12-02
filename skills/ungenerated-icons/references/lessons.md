@@ -180,12 +180,14 @@ it came from. Comma's own look (its palette, its clapperboard character) appears
 48. **A picture inside a ring with a translucent fill sits above the ring.** The ring was positioned and the picture
     wasn't, so the ring's milky fill painted over it and the picture read as faded; give the picture its own layer.
     (Comma, Dec 2026)
-49. **A painted background is one whole scene, never strips laid over the code's sky.** Painted cloud banks and a sun
-    swapped into a code-drawn sky read as no change ("this still looks ass ... look at Pip's paywall"); the fix was one
-    full-screen scene per mood (a saturated sky, a sea of puffy clouds with warm rims, the app's own object as the floor
-    the words sit on), with the approved app's art attached as the bar for finish only. Lesson 46's layers still serve
-    the parts that move (passing clouds, floating props) on top of the scene. (Comma, Dec 2026)
-50. **Put the scene's floor exactly where the screen's words start.** The first paywall scene began its page halfway
-    down while the words started a third of the way down, so the title sat on the clouds and the character floated in
-    the air; measure where the content starts, then say that exact fraction in the brief. (Comma, Dec 2026)
+49. **Keep the app's own look; never paint another app's style onto it.** Asked for painted backgrounds, Comma got
+    thin painted strips over its code sky ("still looks ass ... look at Pip's paywall"), then one full painted scene per
+    mood made the way the owner's other app does it, and both were taken back: "I'm not liking the same thing for my
+    app, not because there is anything wrong with it ... why would you make 19 backgrounds ... I can't even read the
+    text". What held: the app's own sky, one calm look the screens share, and a request changing only what it names.
+    (Comma, Dec 2026)
+50. **Art at the top, words on a clean surface; never text on a busy picture.** The owner's model of a good screen was
+    the paywall: "a top stuff, and then the bottom is very clean". A full-screen picture behind cards and fine print
+    made words unreadable, and a painted floor that didn't start exactly where the words start put the title on the
+    clouds. (Comma, Dec 2026)
 
