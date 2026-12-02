@@ -180,3 +180,12 @@ it came from. Comma's own look (its palette, its clapperboard character) appears
 48. **A picture inside a ring with a translucent fill sits above the ring.** The ring was positioned and the picture
     wasn't, so the ring's milky fill painted over it and the picture read as faded; give the picture its own layer.
     (Comma, Dec 2026)
+49. **A painted background is one whole scene, never strips laid over the code's sky.** Painted cloud banks and a sun
+    swapped into a code-drawn sky read as no change ("this still looks ass ... look at Pip's paywall"); the fix was one
+    full-screen scene per mood (a saturated sky, a sea of puffy clouds with warm rims, the app's own object as the floor
+    the words sit on), with the approved app's art attached as the bar for finish only. Lesson 46's layers still serve
+    the parts that move (passing clouds, floating props) on top of the scene. (Comma, Dec 2026)
+50. **Put the scene's floor exactly where the screen's words start.** The first paywall scene began its page halfway
+    down while the words started a third of the way down, so the title sat on the clouds and the character floated in
+    the air; measure where the content starts, then say that exact fraction in the brief. (Comma, Dec 2026)
+
