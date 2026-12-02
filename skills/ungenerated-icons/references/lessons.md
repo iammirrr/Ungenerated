@@ -169,3 +169,14 @@ it came from. Comma's own look (its palette, its clapperboard character) appears
     (delete the account) stays plain red words with no picture, on its own. Take another app's way of working (an
     image model, one style prompt, small scene elements, a ground), never its look or palette. "I really like the
     Pip's ... it can create clouds, it can create all these little elements that make things pop" (Comma, Nov 2026)
+46. **Paint a moving background as separate layers, never one picture.** A sky that drifts (a far bank, a near bank, the
+    sun, small passing clouds) is painted one layer per run on a transparent canvas, each bank with a straight base
+    line across the whole width and both ends cut off by the canvas edges. Trim each to its alpha and swap it in for
+    the code-drawn shape on the same element, so the code keeps the motion. One set per mood, the same prompt with only
+    the colours changed. The gradient, rings, rays and sparkles stay in code (geometric, already crisp), and so does
+    any edge that must meet a surface with no seam. (Comma, Dec 2026)
+47. **Attach the screen the layer goes on, for placement and palette only,** beside an approved painted picture for
+    the finish, and say so: "never copy its flatness, its text or its character". (Comma, Dec 2026)
+48. **A picture inside a ring with a translucent fill sits above the ring.** The ring was positioned and the picture
+    wasn't, so the ring's milky fill painted over it and the picture read as faded; give the picture its own layer.
+    (Comma, Dec 2026)

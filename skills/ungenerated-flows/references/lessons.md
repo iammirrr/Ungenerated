@@ -290,6 +290,16 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   reminder before the trial ends but scheduled it only if notifications were already on, and they
   were asked later in setup, so nobody got it; schedule it the moment permission is given. (Comma,
   Oct 2026)
+- **Read the funnel before designing a seasonal offer.** In Comma's first week 12 people started the app and one
+  reached the paywall, so a holiday price reaches about one person a week. The offer is made to cost nothing to run
+  (the existing offer product with a dated introductory price: no new product, no update to end it), and the effort
+  goes where people leave (before the paywall) and into being found (a store event). (Comma, Dec 2026)
+- **A seasonal offer is the one-time offer in season dress, said the same honest way.** The price leads, the regular
+  price after it, the free months worked out and never 0, a countdown to its real end date (never a made-up hour),
+  its own painted sky, and one prop placed on the character (a hat on the rig, never painted into it). (Comma, Dec 2026)
+- **No price or trial length is written into a design.** The board reads every price from one table and the app reads
+  the store, so the owner can change prices and trials without a redesign: "I'm also going to tweak pricing and
+  trials". (Comma, Dec 2026)
 
 ## Cancel, deletion, feedback
 
