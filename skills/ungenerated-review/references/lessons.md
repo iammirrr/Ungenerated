@@ -243,3 +243,8 @@ tracker; Pip; CutRoom, a video editor). Each one transfers to any app. Best firs
   (Pip, Nov 2026)
 - **Measure the board, not a feeling.** Long tasks while it loads and for three seconds after: still cards cost a burst
   at load and nothing after; moving cards kept a quarter of the main thread busy. (Pip, Nov 2026)
+- **Measure the gaps the owner calls "off", in every state.** A board's helper drew an icon 1 pt from its button label
+  where the native app leaves 8; and only one of two picks added a line that pushed "Not now" below the screen. Check
+  each selectable state of a screen, not just the default, and copy spacing values from the shipped app. Options built
+  with new drawings that don't fit read as "padding spacing everything ... off": build options from the parts the owner
+  already loved. (Comma, Dec 2026)

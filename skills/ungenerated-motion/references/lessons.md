@@ -243,3 +243,11 @@ are examples only.
   no transition jumps the moment a finger lands and jumps back, which reads as jitter on a phone; give it about 0.14 s
   ease-out both ways. A line that appears later (a hint, a status) keeps its space from the start, so nothing below it
   moves. (Comma, Nov 2026)
+- **A page must not move as it opens.** On the web: an inline (data:) font still gets swapped in after a first frame with
+  `font-display: swap`, so the heading reflows and everything under it drops; use `block` for a font that ships inside
+  the page. Size the page with `min-height: 100svh` (after a `100vh` fallback), so a short page doesn't slide by the
+  height of Safari's bars. A hint and a status that each keep a line leave an empty band; give them one caption line that
+  says what happens, then what's happening. (Comma, Dec 2026)
+- **What changes after a tap keeps its size.** A row that turns from cards into one line of text after the main button is
+  tapped dropped the button 33 points right under the finger; give the row a minimum height so the change is in place.
+  Measure it frame by frame (positions per frame, not a screenshot). (Comma, Dec 2026)

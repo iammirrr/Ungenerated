@@ -1031,3 +1031,17 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   verified origin ("ChatGPT saved a script"), never by the name an app gives itself, sent even in quiet hours because the
   person is using the assistant right then; a tap opens the list it landed in, and an open app refreshes at once. It
   replaces a usage dashboard nobody asked for. (Comma, Nov 2026)
+- **Never ask a question the way in already answered.** Writing starts with what the person has (their idea, a brain
+  dump), then the app's questions, then how to write it; someone who came from a reel they picked skips "how" entirely,
+  because the reel is the answer. Opening on "write it yourself, or from a reel?" read as the app not listening, even
+  though the owner had asked for that order two weeks earlier: the newest word wins. One piece of source can hold many
+  versions of their script, and writing it another way adds a version, never replaces one. (Comma, Dec 2026)
+- **A step that must happen on another device gets one hand-over, not a scatter.** When connecting needs a computer
+  (an assistant whose phone app can't add it yet), keep the same screen and parts as the device that works, say where in
+  the path ("On your computer › Add › Allow"), and put the hand-over in one place: a sheet with a short address to type
+  and Copy or Send, or one tap that emails the link. A loose "Copy link" line under the path pushed the way out off the
+  screen. (Comma, Dec 2026)
+- **Plan items are read by someone who doesn't code.** Each says what it is in one sentence they get on first read,
+  with a picture or an everyday comparison ("like a booking card inside the chat"); accounts are named by their email,
+  including a relay address, never "this one hides its email". Two "what do you mean by this??" in one round means the
+  page failed, not the reader. (Comma, Dec 2026)
