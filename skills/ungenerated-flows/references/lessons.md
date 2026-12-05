@@ -1045,3 +1045,15 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   with a picture or an everyday comparison ("like a booking card inside the chat"); accounts are named by their email,
   including a relay address, never "this one hides its email". Two "what do you mean by this??" in one round means the
   page failed, not the reader. (Comma, Dec 2026)
+- **The IKEA effect: let them build their own space right after the first real action.** Once their first real
+  thing exists (the book they photographed, the word they kept), it lands in a space they then dress themselves
+  on the live object (wall, wood, light, a few things), with one Continue. The same editor opens later from the
+  place itself, so onboarding teaches it. People value what they assembled. (Pip, Dec 2026, after a virtual
+  bookshelf app did it with decor and a name plate)
+- **Rewards grow from the app's own measure of progress,** never a generic streak: a plant on the shelf grows a
+  stage as words turn gold, and a few things unlock at gold-word counts. Reading days or logins would reward
+  showing up, not the thing the app is for. (Pip, Dec 2026)
+- **Never fill covers or artwork by image search.** Use the person's own photo or a licensed fetch, kept in your
+  own storage, so it is the right edition and still there next year. (Pip, Dec 2026)
+- **No avatars or "who are you" profile pictures in a personal tool.** The owner hated a competitor's avatar
+  system; identity is their name on their own things (a shelf's plate), nothing more. (Pip, Dec 2026)

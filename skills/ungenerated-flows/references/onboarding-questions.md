@@ -29,6 +29,12 @@
    their work.
 13. **A control owns every drag that starts on it.** The screen never slides with a ruler or
    slider (`ungenerated-motion` › gestures (references/gestures.md)).
+14. **Ask only what they will SEE change.** "Used later" is not enough: an answer that only tunes
+   copy or a hidden setting reads as profiling, and people notice ("we're collecting a lot of data
+   intentionally, and people might know that", Pip, Dec 2026). Keep the three or four answers that
+   visibly reshape the app (how much they read sizes the story, their language turns on
+   translations, their reading time sets reminders); everything else gets a sensible default and
+   lives in Settings. Ten questions became three.
 
 ## Ask it plainly
 
