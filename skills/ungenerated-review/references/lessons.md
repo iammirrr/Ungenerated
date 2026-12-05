@@ -248,3 +248,10 @@ tracker; Pip; CutRoom, a video editor). Each one transfers to any app. Best firs
   each selectable state of a screen, not just the default, and copy spacing values from the shipped app. Options built
   with new drawings that don't fit read as "padding spacing everything ... off": build options from the parts the owner
   already loved. (Comma, Dec 2026)
+- **A foldable simulator's fold can't be moved from the command line.** Check the open layouts with a Debug-only
+  launch flag that draws the app at the open display's size (regular width, the system column as trailing safe area,
+  the fold as a hairline), compiled out of release, and say plainly that the real fold still needs a check by hand.
+  (Comma, Dec 2026)
+- **When the owner asks to see a web flow, render the real page code for every state, in each host and size, and
+  look at each shot before calling it fixed.** Doing that found six faults a description had missed: a hidden Pro
+  card, a reflow after approving, sign-in buttons below the fold on a laptop, a dead button left live. (Comma, Dec 2026)

@@ -1057,3 +1057,14 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   own storage, so it is the right edition and still there next year. (Pip, Dec 2026)
 - **No avatars or "who are you" profile pictures in a personal tool.** The owner hated a competitor's avatar
   system; identity is their name on their own things (a shelf's plate), nothing more. (Pip, Dec 2026)
+- **Porting to a foldable, two pages switch on only in regular width, and the closed fixes read the width of the
+  system column, which is zero on a normal phone,** so the phone's layouts don't move by a pixel. When the right page
+  holds a pushed screen, the tab bar stays; a tap on the left page replaces the right page instead of stacking behind
+  it. (Comma, Dec 2026)
+- **Words under a deciding button stay on one line at every phone width (320 to 430 pt).** A status that wraps when
+  it changes ("Approved. Taking you back to …") pushes the buttons below it down: the jitter the owner sees. Shorten
+  the words or reserve the line. (Comma, Dec 2026)
+- **What someone must know before deciding sits in the pinned footer, right above the button.** A "needs Pro" card
+  below the fold under a pinned Allow is never read; one line above Allow is. (Comma, Dec 2026)
+- **When a code expires, its replacement takes the dead control's exact spot,** and the old QR fades so it can't be
+  scanned. Never leave the dead button live. (Comma, Dec 2026)
