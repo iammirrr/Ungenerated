@@ -250,6 +250,34 @@ exact looks are examples only; the rule is what transfers.
 - **Where the app has a made object, the site uses that object.** Flat covers on a plank became the
   app's own 3D books (rendered once to pictures from the same model) the moment the owner saw them:
   "you can use 3D as in our app as well here". (Pip, Dec 2026)
+- **A phone beside a 3D thing is 3D too, in the same camera.** A flat phone laid over a book drawn in
+  perspective was read as bad at once: "can the phone be in 3d ???". In CSS: one perspective shared
+  by both, the phone a stack of thin slices for its metal edge under the face, all sized in units of
+  the phone's own width. Never fade a 3D element in (opacity flattens it): bring it in by moving it.
+  (Pip, Dec 2026)
+- **What the phone's demo shows the visitor is lifted off the glass, in front of the phone.** A word's
+  card drawn inside a small phone could not be read and looked like a redrawn UI; raised off the screen
+  towards the viewer it reads at any size, and the screen under it keeps the app's own top bar.
+  (Pip, Dec 2026)
+- **Variations are switched on the page itself, never sent as separate files or described in chat.**
+  Asked for "3 different header" and "tons and tons of variation of same web page": a small bar on the
+  page switches headers and colours (an attribute on the html element, also in the address and
+  remembered), so every pairing is seen live at the owner's own size. When one is picked, delete the
+  bar and the rules of the ones not picked. (Pip, Dec 2026)
+- **The supporting pages ship with the landing page: privacy, terms, support, a guide, account
+  deletion, a 404, robots.txt and llms.txt.** Write them from the app's own legal text and what is
+  switched on in the build, and check the two agree (the app's terms said words stay on the phone
+  while sync was on). Never invent an email, an operator name, a domain or a price: leave named slots
+  a build step fills, and list for the owner what is still empty. "make all the supporting pages as
+  well ... I need everything rn" (Pip, Dec 2026)
+- **The character arrives; it does not stand in a corner.** It jumps out of the loading screen and
+  drops to its place, and drops into each section as that section comes into view, with a squash on
+  landing; transform only, so it stays smooth on a phone. "I want my character to jump drop down"
+  (Pip, Dec 2026)
+- **When the owner says cluttered, take things away before spacing them out.** Navigation cut from
+  five links to three, one line under the form, no hint labels or scattered decoration, then looser
+  lines (1.6) and bigger gaps; the one-screen-a-section check still has to pass afterwards.
+  "line spacing, breathing room ... clutter, I want less" (Pip, Dec 2026)
 
 ## Images
 
