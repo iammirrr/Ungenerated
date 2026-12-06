@@ -278,6 +278,25 @@ exact looks are examples only; the rule is what transfers.
   five links to three, one line under the form, no hint labels or scattered decoration, then looser
   lines (1.6) and bigger gaps; the one-screen-a-section check still has to pass afterwards.
   "line spacing, breathing room ... clutter, I want less" (Pip, Dec 2026)
+- **A variation is a whole different page, never the same page rearranged.** Three header layouts and
+  four colours of one page were thrown out in a sentence: "header and everything need to be 1000%
+  different in all variations". Each variation gets its own idea, world, type, colour, way of
+  scrolling, job for the character and copy (here: a product film on one pinned phone, a paper book
+  whose pages turn, the character's bookcase at night), in its own files, so the losers are deleted
+  by deleting files. Hold them in a plain frame page with a small 1 2 3 switch. (Pip, Dec 2026)
+- **Any phone on the site shows the real app, photographed from the simulator.** App screens redrawn
+  in HTML inside a drawn phone were read at once: "why are you making phone ui look so bad". Shrink
+  the store's own simulator captures for the web and put those in the glass. (Pip, Dec 2026)
+- **The scroll drives the page, and the character has a job in it.** "Add more scrolling" and "make
+  use of character" were answered together: a pinned scene that plays as you scroll (sticky, one
+  passive listener, transform and opacity only), with the character riding it: perched on the phone
+  and jumping sides, jumping the turning page, dropping from shelf to shelf. Big, never parked in a
+  corner. (Pip, Dec 2026)
+- **Building several whole variations at once: one written brief, one shared kit, one agent a page.**
+  Cut the shared stylesheet and script down to what every page needs first (fonts, tokens, the
+  character, scroll progress, the form), give each agent only its own three files and forbid it the
+  others' so the pages stay different, and judge each from its own screenshot sheets before
+  showing anything. (Pip, Dec 2026)
 
 ## Images
 
