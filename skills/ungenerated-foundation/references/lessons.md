@@ -225,6 +225,31 @@ exact looks are examples only; the rule is what transfers.
   The voice-following demo was rebuilt to play the wave and type each sentence on its own, and the
   privacy policy says the site never asks for the microphone. "I do not want them to kind of like ask
   for their permission for Mike" (Comma, Nov 2026)
+- **Every section is exactly one screen, at the size the owner is looking at.** Ask or work out their
+  window (here a preview pane about 1240 by 630, far shorter than a laptop screen), size type and
+  pictures by the screen's height as well as its width, and measure every section by script at that
+  size and at a phone with the browser's bars showing before sending it. "it's not coming across the
+  one screen at the same time ... that makes it very hard for me to appreciate" (Pip, Dec 2026)
+- **A phone drawn in code takes its measures from the phone, never from the page.** A frame given as
+  a percentage of padding is worked out from the parent's width, so a 3.5% band came out near 9% of
+  the phone and was read at once: "THIS ISNT IPHONE". Use units of the phone's own width and the real
+  proportions: a metal band about 1.2% wide, a black bezel about 2%, corners about 17%, the island 31%
+  wide and 9% tall, the clock and status marks beside it. (Pip, Dec 2026)
+- **A phone held over something shows its camera, never a tidy copy of the thing.** The page in the
+  screen is bigger than the screen, so its lines run off both sides; it slides as the phone moves; the
+  app's own brackets look for a word, close on it, and the card comes up. A page neatly reset to the
+  phone's width read as an e-reader: "it's supposed to show like the camera ... it's scanning for
+  words, he clicked on, set it". (Pip, Dec 2026)
+- **Articles are pages: one address each, in their own folder, listed on the home page.** Written as
+  pop-ups over the landing page they were first called useless, then: "We are making articles for SEO
+  and ASO purposes, so why did you create them without a page". Each gets its own title, description
+  and article data; adding one is copying a page and adding a row. (Pip, Dec 2026)
+- **Check the list of features with the owner before a section sells one.** A section built on a
+  feature that existed in the build was thrown out: "This is not a feature in our app". What the owner
+  counts as the product is the list, not what the code contains. (Pip, Dec 2026)
+- **Where the app has a made object, the site uses that object.** Flat covers on a plank became the
+  app's own 3D books (rendered once to pictures from the same model) the moment the owner saw them:
+  "you can use 3D as in our app as well here". (Pip, Dec 2026)
 
 ## Images
 
