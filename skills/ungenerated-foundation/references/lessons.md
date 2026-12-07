@@ -318,6 +318,26 @@ exact looks are examples only; the rule is what transfers.
   range freezes half-done). Links go to zero-height marks between screens, because a link to a stuck screen doesn't
   scroll. The entrance is the app's own moment from simulator pictures (the camera reading the page, the word tapped,
   its card coming up), on a calm expo-out, never a bounce: "the entrance looks shit". (Pip, Dec 2026)
+- **When the owner names landing pages to learn from, write down what they share before drawing anything.** Three app
+  sites he liked (a food journal, a planner, his own time tracker) share: a calm light ground and one accent colour; a
+  plain headline, one sentence, one button, the product shown at once; "how it works" in numbered steps; every feature
+  as ONE small piece of the app in a soft panel with a short name and one line on how it helps; the mascot small and
+  often, beside the headings; a "why it's different" block; articles, questions, a closing call to action; a page that
+  flows, with gentle reveals. Build on the shared list, and let each version take one site's grammar whole (steps
+  centred with the mascot by each heading; or two-line headings on the left with rows of three cards and one dark
+  band), so two versions are two real choices. (Pip, Dec 2026)
+- **"Minimise the UI" on a landing page: draw the app's own part simply and large, never a whole screen shrunk.** A
+  full screenshot in a phone is too dense to read at tile size. Per feature, keep only the parts that carry it (the
+  page with the brackets on the word, the word's card, the book with its stamps, one exercise), set them in the kit's
+  real type at 16px or more inside a soft panel with a lot of air, and let each loop while it is on screen (a class
+  from an IntersectionObserver, keyframes on transform and opacity, every part of one piece on the same duration so
+  the story stays in step). Keep one real screen in a real phone for the first screen, so the page still shows the
+  true app. Take the headline style and the words from the app's onboarding: the site then sounds like the app.
+  (Pip, Dec 2026)
+- **One screen a section still holds on a flowing page.** Give every row of cards its own heading so each row is a
+  whole screen on a laptop; on a phone let the row stack, and check each card fits the screen under the bar instead
+  of the whole row. A selector written for a tile's caption ("tile p", "tile span") also catches the text inside the
+  small UI drawn in the tile: scope captions to the tile's own children. (Pip, Dec 2026)
 - **Building several whole variations at once: one written brief, one shared kit, one agent a page.**
   Cut the shared stylesheet and script down to what every page needs first (fonts, tokens, the
   character, the form), give each agent only its own three files and forbid it the
