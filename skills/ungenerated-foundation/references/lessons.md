@@ -338,6 +338,29 @@ exact looks are examples only; the rule is what transfers.
   whole screen on a laptop; on a phone let the row stack, and check each card fits the screen under the bar instead
   of the whole row. A selector written for a tile's caption ("tile p", "tile span") also catches the text inside the
   small UI drawn in the tile: scope captions to the tile's own children. (Pip, Dec 2026)
+- **When the owner compares two versions, his notes are a merge order, not a vote.** "I hate the header of version 1,
+  version 2's is better, I like version 2's second section, the first one's steps were right" means ONE page built from
+  the named parts. Don't wait for a pick and don't keep both alive; say in the reply that it is one page again and
+  what was dropped. (Pip, Dec 2026)
+- **A first screen that "isn't punchy": the app's own signature scene, edge to edge, with the character large.** A split
+  screen with a phone, and a boxed demo in a panel, both read as templates. Take the scene the app itself opens on
+  (here its evening sky over an open book), run it full bleed and let it flow into the page's paper, stand the
+  character big in it, and let two or three of the app's real pieces (the word's card, stamps) play round the
+  character. Place those pieces from the character's box with variables, so they keep their places at every size.
+  The bar is clear over the scene and paper after, from an observer on a marker at the scene's edge. (Pip, Dec 2026)
+- **"We are making a website, not the steps."** No step labels. One heading that says the whole act in the owner's own
+  sentence ("Point your iPhone at the page and know the meaning"), and the moments as one row of big tiles under it,
+  each named by its verb in the accent (Point, Tap, Keep). (Pip, Dec 2026)
+- **When a drawn mini is turned down twice, show the real screen whole in a phone.** Minis carry one part (a page, a
+  card). A whole screen's worth drawn small (exercises, a shelf) was "bad in every version" and "not showing the shelf
+  as a whole". Two or three real captures in phones, staggered; on a phone, a sideways snap row whose phones are sized
+  from the row's own height (a size container), so nothing is cut. (Pip, Dec 2026)
+- **A looping panel is never empty.** A piece waiting for its turn stays in place, dimmed, and comes forward; a panel
+  blank for a third of its loop reads as broken, and that is the frame a screenshot catches. (Pip, Dec 2026)
+- **Article pictures come from the app's own art, through a tool page.** One page outside the build with a 1200 by 630
+  section per article (the app's sky, the character, the real cover, the app's icons and stamps), photographed into
+  one file each and used on the home card, the list and the top of the article. No stock photos, nothing generated.
+  (Pip, Dec 2026)
 - **Building several whole variations at once: one written brief, one shared kit, one agent a page.**
   Cut the shared stylesheet and script down to what every page needs first (fonts, tokens, the
   character, the form), give each agent only its own three files and forbid it the
