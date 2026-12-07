@@ -283,18 +283,28 @@ exact looks are examples only; the rule is what transfers.
   different in all variations". Each variation gets its own idea, world, type, colour, way of
   scrolling, job for the character and copy (here: a product film on one pinned phone, a paper book
   whose pages turn, the character's bookcase at night), in its own files, so the losers are deleted
-  by deleting files. Hold them in a plain frame page with a small 1 2 3 switch. (Pip, Dec 2026)
+  by deleting files. Put a small 1 2 3 switch on each page and let the home page send the visitor to
+  the last one looked at; never hold them in a frame page, which scrolls worse. (Pip, Dec 2026)
 - **Any phone on the site shows the real app, photographed from the simulator.** App screens redrawn
   in HTML inside a drawn phone were read at once: "why are you making phone ui look so bad". Shrink
   the store's own simulator captures for the web and put those in the glass. (Pip, Dec 2026)
 - **The scroll drives the page, and the character has a job in it.** "Add more scrolling" and "make
-  use of character" were answered together: a pinned scene that plays as you scroll (sticky, one
-  passive listener, transform and opacity only), with the character riding it: perched on the phone
-  and jumping sides, jumping the turning page, dropping from shelf to shelf. Big, never parked in a
-  corner. (Pip, Dec 2026)
+  use of character" were answered together: a pinned scene that plays as you scroll, with the
+  character riding it: perched on the phone and jumping sides, jumping the turning page, dropping from
+  shelf to shelf. Big, never parked in a corner. (Pip, Dec 2026)
+- **Nothing on a page is moved by a scroll handler.** A pinned 3D phone whose transform JavaScript set
+  from the scroll position was called "absolutely garbage ... it's jittering": the browser scrolls on
+  its own thread and the script catches up a frame later, so anything it moves shakes, and no frame
+  timer shows it. Start motion when a thing arrives (an IntersectionObserver toggles a class, a CSS
+  transition plays in time) or tie it to the scroll with a CSS scroll timeline, which runs on the same
+  thread as the scroll. (Pip, Dec 2026)
+- **An effect earns its place only by showing the product being used.** "I like the page turning
+  effect, but it's just nothing without actual use case": a page turn that turns to another empty page
+  is decoration. Each turn, drop or reveal must land on the real use: a real page, the phone over it,
+  the word caught, its meaning, the word kept. (Pip, Dec 2026)
 - **Building several whole variations at once: one written brief, one shared kit, one agent a page.**
   Cut the shared stylesheet and script down to what every page needs first (fonts, tokens, the
-  character, scroll progress, the form), give each agent only its own three files and forbid it the
+  character, the form), give each agent only its own three files and forbid it the
   others' so the pages stay different, and judge each from its own screenshot sheets before
   showing anything. (Pip, Dec 2026)
 
