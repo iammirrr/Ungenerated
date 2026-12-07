@@ -302,6 +302,15 @@ exact looks are examples only; the rule is what transfers.
   effect, but it's just nothing without actual use case": a page turn that turns to another empty page
   is decoration. Each turn, drop or reveal must land on the real use: a real page, the phone over it,
   the word caught, its meaning, the word kept. (Pip, Dec 2026)
+- **When the owner keeps naming a reference site, follow its grammar to the letter and stop making
+  directions.** The owner pointed at their other app's site three times; three rounds of whole
+  "directions" (a pinned film, page turns, a stamp album, a picture-book story) ended in "none of them
+  look clean and minimal and nice, please use [it] as inspiration". What answered it was one page in
+  that site's grammar: each screen one two-line headline with one word in a tilted block, one grey
+  line, one real piece of the app, a lot of air; the brand colour for the first screen and one band,
+  paper for the rest; the mascot at the phone's foot; motion only as the first screen arrives. Read
+  the reference's own source for its numbers (type scale, line height, spacing, phone size) instead of
+  judging from a screenshot. (Pip, Dec 2026)
 - **Building several whole variations at once: one written brief, one shared kit, one agent a page.**
   Cut the shared stylesheet and script down to what every page needs first (fonts, tokens, the
   character, the form), give each agent only its own three files and forbid it the
