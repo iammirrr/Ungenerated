@@ -311,6 +311,13 @@ exact looks are examples only; the rule is what transfers.
   paper for the rest; the mascot at the phone's foot; motion only as the first screen arrives. Read
   the reference's own source for its numbers (type scale, line height, spacing, phone size) instead of
   judging from a screenshot. (Pip, Dec 2026)
+- **"Like a website with scrolling effect" means the screens stack, and each one's pieces arrive with it.** A calm
+  page of still, centred screens was read as slides. What answered it: each screen sticky, sliding up over the last
+  (rounded top, a shadow), the one beneath sinking a little; inside each, the headline, the phone, the cards arrive on
+  CSS view timelines whose ranges end by the time the screen is whole (a stuck screen's progress stops, so a later
+  range freezes half-done). Links go to zero-height marks between screens, because a link to a stuck screen doesn't
+  scroll. The entrance is the app's own moment from simulator pictures (the camera reading the page, the word tapped,
+  its card coming up), on a calm expo-out, never a bounce: "the entrance looks shit". (Pip, Dec 2026)
 - **Building several whole variations at once: one written brief, one shared kit, one agent a page.**
   Cut the shared stylesheet and script down to what every page needs first (fonts, tokens, the
   character, the form), give each agent only its own three files and forbid it the
