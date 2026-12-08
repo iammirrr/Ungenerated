@@ -527,3 +527,7 @@ exact looks are examples only; the rule is what transfers.
   (Comma, Nov 2026)
 - **Show progress as the thing's own shape, never "n of m":** a script's beats as segments sized by their words, a week as
   seven dots. (Comma, Nov 2026)
+- **A footer is spread out, with icons for the ways to reach you.** Brand, one line and the store badge; then columns
+  for the site, legal, and getting in touch, where email, help and feedback each get a line icon and a short note
+  ("A person reads every email"); a base row with the copyright and the next platform's waitlist. One centred row of
+  links reads unfinished. "Spread footer nicely, it looks shit, use icon for emails" (Comma, Dec 2026)

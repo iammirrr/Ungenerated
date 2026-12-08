@@ -272,3 +272,12 @@ screenshot and trailer lessons is in `references/screenshots-lessons.md` and `re
   link; a `robots.txt` that allows everyone with the sitemap; the app's `MobileApplication` JSON-LD. Check that
   Cloudflare's "Block AI bots" and Bot Fight Mode aren't turning AI crawlers away (fetch the page with GPTBot's and
   ClaudeBot's user agents). (Comma, Nov 2026)
+- **The store badge is the store's own artwork.** Use Apple's Download on the App Store badge exactly as Apple's
+  marketing page gives it, not a button that says the same thing. For a platform you aren't on yet, never its badge
+  (Google allows its badge only for apps on Google Play): put a button of the same shape beside it, "Join the waitlist
+  for Android", that opens a name and email form saved with its own source, so the list can be counted. "Use the
+  original ... for Android make a waiting list" (Comma, Dec 2026)
+- **A blog is built before its posts are ready, and kept out of search until each one is.** The home section, the list
+  and the article page go up with placeholder posts; each placeholder says Draft, carries `noindex`, and stays out of the
+  sitemap until the owner approves it. Covers are drawn (one word in the brand's box on its colours), never a creator's
+  frame. "Add dummy articles and its screen, we will be using that in near future for SEO" (Comma, Dec 2026)

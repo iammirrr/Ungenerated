@@ -75,3 +75,9 @@ Lessons from Comma (iOS, with a speech-following teleprompter), CutRoom (a Mac v
   URLs in the database in one transaction, republish the index file, and point the new build at the new domain. Old builds
   keep reading the index from the old address, and the index they get now points every picture at the new domain.
   (Comma, Nov 2026)
+- **Pictures at the size they're shown, then a long cache.** A 520 x 924 JPEG shown as an 82 px circle became a 240 px
+  square WebP (84 KB to 4 KB); a landing page's pictures went from 1.1 MB to 0.37 MB. Lazy-load everything below the
+  fold with its width and height set, preload the font the first paragraph uses, and load styles that only
+  script-drawn parts need without blocking the first paint. When a Worker serves the site's files, set `cache-control`
+  where it answers: a year for CSS and JS linked with `?v=`, a month for fonts and media, pages always fresh. "Make
+  sure that this website is extremely optimized in every possible way" (Comma, Dec 2026)

@@ -251,3 +251,10 @@ are examples only.
 - **What changes after a tap keeps its size.** A row that turns from cards into one line of text after the main button is
   tapped dropped the button 33 points right under the finger; give the row a minimum height so the change is in place.
   Measure it frame by frame (positions per frame, not a screenshot). (Comma, Dec 2026)
+- **A website reads the same with motion off.** With Reduce Motion (or Low Power Mode) on, every animated section jumps
+  to its end state, so lay out the end state, not only the moving one: two cards placed absolutely for the animation
+  overlapped the line under them once they stopped. Stack them in the flow on phones. Low Power Mode also blocks video
+  autoplay, and iOS Safari then draws its play button over every video without controls: hide
+  `video::-webkit-media-controls-start-playback-button` and let the poster show. Test with the emulated
+  `prefers-reduced-motion` and on a real iPhone. "Turn on low or reduce motion fucks the site, that shouldn't happen in
+  the slightest" (Comma, Dec 2026)
