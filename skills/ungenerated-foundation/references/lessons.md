@@ -567,3 +567,10 @@ exact looks are examples only; the rule is what transfers.
   for the site, legal, and getting in touch, where email, help and feedback each get a line icon and a short note
   ("A person reads every email"); a base row with the copyright and the next platform's waitlist. One centred row of
   links reads unfinished. "Spread footer nicely, it looks shit, use icon for emails" (Comma, Dec 2026)
+- **When the work piles up, give one ordered plan where every step says who does it.** Three kinds: what only the
+  owner can do (their logins), what they hand over (a word, an answer, an ID; never a key in a box), and what the
+  agent does. Each step has why, how (link to the clicks), minutes, what the agent will check, a "done" tick and a
+  comment box, and the owner's one next step sits at the top. When the owner ticks a step, the agent checks it itself
+  before marking it checked and writes what it saw beside the step; a step that isn't right gets "needs another look"
+  and the reason. "THING I NEED TO DO THING YOU NEED TO DO THING I WILL GIVE SO YOU CAN DO ... say I did you confirm
+  mark it done" (Comma, Dec 2026)
