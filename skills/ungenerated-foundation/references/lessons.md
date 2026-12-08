@@ -396,6 +396,31 @@ exact looks are examples only; the rule is what transfers.
   checkVisibility() before measuring. (Pip, Dec 2026)
 - **Stills of looping tiles: shoot each row at the moment its own loop is full.** Loops of 7, 8 and 9 seconds never
   line up; one hold time catches some tile mid fade and the owner sees a hole. (Pip, Dec 2026)
+- **Never give every section the same layout.** A page where each section is a row of three panels was thrown out
+  whole ("why would you create all of these sections in three panels"), even with good pictures in them. One row of
+  panels on the page at most, for the features that really are three small things; every other section gets its own
+  scene. Neat alignment was liked: keep it. (Pip, Dec 2026)
+- **Teach the main action with the device doing it.** One phone held over the real thing (a page), playing the steps
+  in turn, beside a short list whose open step fills a bar and takes a tap. Not three tiles. (Pip, Dec 2026)
+- **The feature's signature object should be on the page as itself.** A bookcase built from the app's own art (the
+  band 9-sliced with border-image, its walls, lights, real covers) that the visitor can change, not two phone
+  screenshots beside a list. (Pip, Dec 2026)
+- **"The words come out of it" means out of the card that shows the word.** A new word shows on the card, then its
+  stamp leaves the card for its place. Measure centre to centre at the moment of flight and animate x and y on two
+  curves for the arc. (Pip, Dec 2026)
+- **Draw the app's piece in the app's own measures.** A stamp with guessed padding was called awful; the board's
+  numbers written in em fixed it. Look the numbers up before drawing. (Pip, Dec 2026)
+- **Check the owner's real window, not a remembered one.** His pane was 1280 x 588, shorter than the 630 on file, and
+  the bar sat on the headline. Read the size off his own screenshots each round and add it to the fit check. Size the
+  first screen's art from the window's height. (Pip, Dec 2026)
+- **A status line that costs a row can float.** The form's message became a pill under the form, shown only when it
+  has words, and the first screen got its row back. (Pip, Dec 2026)
+- **A list that opens one line at a time must hold its height.** Give every line room for two rows, or the heading
+  above a centred column jumps at each step. On a phone turn the list into a row of bars over the one step that is
+  playing, so the picture and its words share the screen. (Pip, Dec 2026)
+- **Check the page's width on a phone, not only its height.** One picture 16px too wide made the whole page wider
+  than the screen and pushed the fixed bar's button off the edge; body overflow clip hid it from a glance. Compare
+  scrollWidth with the window in the fit check. (Pip, Dec 2026)
 
 ## Images
 
