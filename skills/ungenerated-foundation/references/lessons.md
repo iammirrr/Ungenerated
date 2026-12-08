@@ -443,6 +443,20 @@ exact looks are examples only; the rule is what transfers.
   hide its text; fragments read as a fault. (Pip, Dec 2026)
 - **A check told the wrong size passes quietly.** In zsh "1450 780" in one variable is one word, and the script ran
   at its default. Print the size the check used and read it. (Pip, Dec 2026)
+- **Help pages are read out of the code, not remembered.** A help centre written from what the app is believed to do
+  drifts at once. Read every label, default and limit from the code, keep the pages as data, and generate them; rerun
+  when the app changes. Comparisons with other apps cite each maker's own page for every fact and say where the
+  other app is better; what can't be confirmed is left out. (Pip, Dec 2026)
+- **A waitlist isn't done until a row lands.** A form that "submits" proves nothing: post from the real page on the
+  live host, read the row back from the database, then delete every test row. New tables may not be granted to the
+  server's role by default; grant only insert (and select where an upsert needs it), keep the public roles out.
+  (Pip, Dec 2026)
+- **A new serverless address takes a minute.** A freshly deployed Worker answered 404 and odd error codes for a
+  minute while it spread, then 200 everywhere. Retry for a minute before debugging code. (Pip, Dec 2026)
+- **Don't re-render art the owner already approved.** Re-photographing pictures at 2x from a tool that changed since
+  changes the art itself. Compare old and new side by side; if they differ, keep the approved files. (Pip, Dec 2026)
+- **An em-wide child stretches a 1fr track.** A grid of 1fr columns grew past the window because a child had a
+  width in em; 1fr has a content minimum. Use minmax(0, 1fr) and check the page width at every size. (Pip, Dec 2026)
 
 ## Images
 
