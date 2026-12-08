@@ -366,6 +366,36 @@ exact looks are examples only; the rule is what transfers.
   character, the form), give each agent only its own three files and forbid it the
   others' so the pages stay different, and judge each from its own screenshot sheets before
   showing anything. (Pip, Dec 2026)
+- **The screen the owner loves becomes the layout of the screen he only likes.** "The footer is lovely, more aligned,
+  this should apply to the main header": put both on ONE rule (same centring, same character, same scene) instead of
+  restyling the first screen towards it by eye. (Pip, Dec 2026)
+- **"It should pump the words out": an emitter, not pieces standing still.** Small pieces round a character should come
+  OUT of something in the scene (the book's gutter), one after another, on two keyframes (sideways on a wrapper, up on
+  the piece) so each flies a curve and settles; each piece has its own resting spot in variables. On a phone keep two
+  at rest and let the others pass. (Pip, Dec 2026)
+- **A row of steps is one scene shown three times, carrying one thing through.** Three tiles in three looks (a page, a
+  card, a book on lilac) "don't match". Use the same page in the first two and the app's real destination in the third
+  (the real shelf), with the SAME word scanned, tapped, then landing. If the owner asks "where is the shelf", the last
+  tile was showing a symbol of the feature and not the feature. (Pip, Dec 2026)
+- **"More graphical" means the app's own picture art, not text in pills.** A chain of four text pills became the app's
+  own 3D icons joined by dots with one line under each. Write each icon's path out in full in the script so the build
+  copies only what is used. (Pip, Dec 2026)
+- **When real phones and drawn exercises have both been turned down, show each way as ONE picture.** The single thing
+  that happens (a stamp turning gold, a stamp dropping into a gap, a speaker and three stamps), large in a panel, with
+  the verb as the tile's name. Count every way the app has in the heading ("six ways"), then split them over two rows
+  with their own headings so each row is still one screen. (Pip, Dec 2026)
+- **"Better partitioning": a feature section is its picture plus three named parts.** Each part has an app icon, a
+  short name and one line, with a hairline between. A paragraph beside two phones reads as one lump. (Pip, Dec 2026)
+- **Show the change, not the result.** "Saves a line you love" is the line being marked and THEN becoming the quote
+  the way the app draws it. Copy the app's own shapes (the torn paper's masks) so the tile is the app. (Pip, Dec 2026)
+- **Depth on the guide, support, privacy and articles: one helper a page, each told to prove every sentence in the
+  code.** They found what the home page had wrong (a "download once" that does not exist), limits nobody had written
+  down, and places where the app's own legal text disagrees with the code. Hand the owner those as a list of
+  decisions; never settle them yourself. Answers on the home page are whole answers, never "Not yet." (Pip, Dec 2026)
+- **The one-screen checker must skip what is not shown.** Answers inside closed details have boxes; ask
+  checkVisibility() before measuring. (Pip, Dec 2026)
+- **Stills of looping tiles: shoot each row at the moment its own loop is full.** Loops of 7, 8 and 9 seconds never
+  line up; one hold time catches some tile mid fade and the owner sees a hole. (Pip, Dec 2026)
 
 ## Images
 
