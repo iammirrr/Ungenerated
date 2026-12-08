@@ -421,6 +421,28 @@ exact looks are examples only; the rule is what transfers.
 - **Check the page's width on a phone, not only its height.** One picture 16px too wide made the whole page wider
   than the screen and pushed the fixed bar's button off the edge; body overflow clip hid it from a glance. Compare
   scrollWidth with the window in the fit check. (Pip, Dec 2026)
+- **A section left as it was counts as "not improved".** When the owner says a round is going well, every section he
+  did not praise by name is still open; rebuild those, do not polish around them. (Pip, Dec 2026)
+- **Type alone is not a scene.** The line set large twice, with icons in it, got one word back. A section about a
+  feeling needs the thing happening: the page, the word that stops you, what pulls you away, then the fix. (Pip, Dec 2026)
+- **A remark is not always a request.** "There are not so many words on the phone's screen" was why it could go
+  faster, not an order to make the words bigger; bigger looked worse. When a sentence can be a reason or a request,
+  change only what he asked for. (Pip, Dec 2026)
+- **One feature shown six ways reads as six sections.** Review is one promise ("so you don't forget"): one piece and
+  one line. The full list belongs in the guide. (Pip, Dec 2026)
+- **The words column holds its width; the objects shrink.** On a full-width scene give the text a fixed share
+  (flex 0 0 38%) and size the objects by width with an aspect ratio, or a wide window squeezes the heading over the
+  picture. (Pip, Dec 2026)
+- **The owner may be watching the local page while it is half built.** He sent notes on states that were minutes old.
+  Keep each save whole, and say when a section is ready to look at. (Pip, Dec 2026)
+- **Nothing that fades in on entry at the foot of a one-window screen.** Its top never crosses the observer's margin,
+  so it never shows. (Pip, Dec 2026)
+- **A moved element becomes the measuring parent.** In Chrome an element with translate is the offsetParent, so the
+  brackets landed two lines off; move the positioned ancestor, measure against it. (Pip, Dec 2026)
+- **A sliver of a page shows cut-off letters.** Where only an edge of a text object peeks out from behind another,
+  hide its text; fragments read as a fault. (Pip, Dec 2026)
+- **A check told the wrong size passes quietly.** In zsh "1450 780" in one variable is one word, and the script ran
+  at its default. Print the size the check used and read it. (Pip, Dec 2026)
 
 ## Images
 
