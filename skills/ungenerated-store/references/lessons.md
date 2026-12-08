@@ -281,3 +281,31 @@ screenshot and trailer lessons is in `references/screenshots-lessons.md` and `re
   and the article page go up with placeholder posts; each placeholder says Draft, carries `noindex`, and stays out of the
   sitemap until the owner approves it. Covers are drawn (one word in the brand's box on its colours), never a creator's
   frame. "Add dummy articles and its screen, we will be using that in near future for SEO" (Comma, Dec 2026)
+
+## Websites, articles and AI search
+
+- **Check every growth tip against its official source before it changes anything; drop the promotion.** Tips saved
+  from social posts mix real news (a dated spam update, a new Search Console report) with a product pitch and numbers
+  nobody can check. Write each claim down with its official source and a verdict (verified, partly, unverified,
+  false), keep the method, drop the product. "DONT FALL FOR ANY PROMOTION SHIT REMEMBER WE RESEARCH OURSELVES TOO"
+  (Comma, Dec 2026)
+- **One page per goal, not one per research round.** Two research pages for the same goal (a marketing page and a
+  websites checklist) got "MERGE THESE BOTH AND MAKE 1": every site, tick and guideline on one page, a notes box under
+  every part, and an inbox where the owner drops new material for the next round. (Comma, Dec 2026)
+- **The owner opens the accounts; the agent does everything after "done".** List only what needs the owner's login
+  (search consoles, analytics, webmaster tools, directory profiles) as numbered steps with the exact clicks and what to
+  send back. "First initial setup, I will say done, and then you will create all of that." (Comma, Dec 2026)
+- **Where to list: one tick per product, not one per place.** Each place says which products it fits, why, how and
+  what it costs, and carries a tick for each product. "put this app here, and here ... and then I'll tell you, okay, I
+  put that here" (Comma, Dec 2026)
+- **Write the article rulebook first, then automate it.** Topic choice, the research brief, keywords, the page's
+  shape, style, links, images, the checklist and the pace live in one written guide; the automation reads that guide
+  and nothing else. "once we are done with the articles ... we just simply have to put in the instructions" (Comma,
+  Dec 2026)
+- **One written image style per site.** Article images made by an image model must be "very, very consistent": each
+  site gets one style sheet (palette, medium, framing, what never appears) and every prompt starts from it. (Comma,
+  Dec 2026)
+- **Write for the whole question ladder, not just the app's name.** Articles answer the how-to question; an assistant
+  names an app on the next question ("is there an app for that?") only when other trusted pages (store pages, videos,
+  lists, forums) already mention it, so those mentions are earned, never bought. "if somebody asks, bro, how do I write
+  my scripts? ... is there any app for that? It points toward our app." (Comma, Dec 2026)
