@@ -201,6 +201,17 @@ screenshot and trailer lessons is in `references/screenshots-lessons.md` and `re
 71. **A series of posts mixes formats; the signature one goes on a few, not all.** The ruler-and-fix process went on
     the paywall and a few screens; the rest showed the opening built up from wireframes, flows of several screens and
     the character before and after. "I don't want like every screen to have that" (Comma, Nov 2026)
+87. **The process post is the format that lands: one thing on screen, an inspector beside it, a step at a time.**
+    Each step opens with a switch the cursor flips, shows the change on the real thing, then folds to one ticked line
+    with its value ("100 ms", "×2"). End on everything switched on, and put the real numbers in the reply. Game-feel
+    and design-psychology topics fit it well: a jump, a hit, a health bar, a reward, a streak, a retry. "I love this
+    format of videos" (Comma, Dec 2026)
+88. **Check every number in a design-psychology post against the paper or the source code itself.** Popular claims are
+    often off: loss aversion's 2.25 comes from the 1992 paper, not 1979; screenshake is trauma squared or cubed; a
+    well-known platformer holds its jump speed while the button is held and lets gravity take over on release, rather
+    than cutting the speed. Write down what you couldn't verify
+    and leave it out of the post. Show a real page or line from the source, never a drawn brain or data curve.
+    (Comma, Dec 2026)
 
 ## Uploading the listing
 
