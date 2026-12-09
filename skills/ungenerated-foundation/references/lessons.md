@@ -574,3 +574,8 @@ exact looks are examples only; the rule is what transfers.
   before marking it checked and writes what it saw beside the step; a step that isn't right gets "needs another look"
   and the reason. "THING I NEED TO DO THING YOU NEED TO DO THING I WILL GIVE SO YOU CAN DO ... say I did you confirm
   mark it done" (Comma, Dec 2026)
+- **Every item on a working page gets a two-way box: tell me, check it, help me.** Not only the plan's steps: each
+  setup step, job and listing gets a box and two buttons, "Check it for me" and "Help me". The agent's answer shows
+  under the box as plain text, an ask stays open until an answer newer than it exists, and the top of the page lists
+  what's waiting for the agent with a link to each. A box never takes a key or a password. "add text box for each so i
+  tell and ask to verify or ask for help" (Comma, Dec 2026)
