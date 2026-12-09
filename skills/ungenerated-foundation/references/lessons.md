@@ -579,3 +579,12 @@ exact looks are examples only; the rule is what transfers.
   under the box as plain text, an ask stays open until an answer newer than it exists, and the top of the page lists
   what's waiting for the agent with a link to each. A box never takes a key or a password. "add text box for each so i
   tell and ask to verify or ask for help" (Comma, Dec 2026)
+- **Never call something impossible when it's only work.** If a platform can't run the code as it is but could after a
+  rebuild (PHP on a serverless host, a server app on the edge), say what the rebuild takes: what changes, roughly how
+  long, the risk, and the safe path (a test address first, the switch on the owner's word, the old copy kept a week).
+  Then recommend what serves the owner's goal best, not what's least work. "what do you mean cloudflare cant do that i
+  think thing its kinda dumb... we want crazy goood search visuiablity of everythign" (websites, Dec 2026)
+- **Search Console: add the Domain property, never URL prefix.** Domain is verified by one DNS line and covers every
+  address (www or not, http or https, every page); URL prefix asks for a file on the site and covers one address only.
+  Make every site the same kind, so the owner never wonders why one was verified differently. "why commascripts
+  verified differently than the others" (websites, Dec 2026)
