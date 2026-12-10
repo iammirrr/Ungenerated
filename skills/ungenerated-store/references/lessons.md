@@ -344,7 +344,7 @@ screenshot and trailer lessons is in `references/screenshots-lessons.md` and `re
 - **Pace an article with pictures that each do one job.** The model page puts one every two or three sections: the
   cover; the key table as a white card on a soft panel the cover's colour; a picture of a section's idea; the mascot on a
   pale panel before the short product paragraph; a closing panel with a big title, the buttons and the mascot. Build the
-  slots into the template (an On this page box after the short answer, the app's real screen rising from a tinted panel
+  slots into the template (a contents list in the margin after the short answer, the app's real screen beside the text
   after the first section that names it) so every page gets them. "LOOK HOW THE HELL THEY HAVE REALLY NICE STRUCTURE
   IMAGES WITHIN SO YOU ARE LEARNING TO UNDERSTAND THESE LITTLE THINGS" (Comma, Dec 2026)
 - **Icons only where a table lists apps.** Matching cell text to app names put a teleprompter app's icon on a feature
@@ -362,8 +362,8 @@ screenshot and trailer lessons is in `references/screenshots-lessons.md` and `re
   ATELAST 2 types" (Comma, Dec 2026)
 - **Comparison pages are switch pages, written for the AI answer.** Model them on a well-made "X alternative" page: a
   centred hero that names both apps, a one-line answer under it, the store badge, three short tiles, the app in action
-  (its real screens, one step each), "why people switch" cards, the table with dated prices, questions people ask, and a
-  closing band with the badge. Each block answers one question in a sentence an assistant can quote. Do it for every
+  (its real screens, one step each), "why people switch" reasons, the table with dated prices, questions people ask, and an
+  open ending with the badge and the character (no boxes, no bands: see "No containers" below). Each block answers one question in a sentence an assistant can quote. Do it for every
   comparison page at once. "LOOK FROM AEO OF PRESPECTIREVE ... MAKE EVERYTHIGN FOR ALL" (Comma, Dec 2026)
 - **Audit before anything goes live.** One h1; a title of 70 characters or fewer and a description of 165 or fewer,
   each unique; a canonical; a share image of the page itself, not the app icon; a large-image card; alt text and a size
@@ -374,3 +374,39 @@ screenshot and trailer lessons is in `references/screenshots-lessons.md` and `re
   the hub, the footer, the sitemap or llms.txt; sentences on other pages that point to it are dropped by the build while
   it waits and come back by themselves when its "ships" mark is deleted. Nothing on the site may promise what the
   App Store build can't do. (Comma, Dec 2026)
+- **No containers on a website, anywhere.** Tinted or bordered boxes around the short answer, an "In short" summary,
+  an "On this page" list, a table, a reasons list, a FAQ or a closing call to action all read as generated. Words sit on
+  the page; set things apart with type size (the short answer in big type), real pictures, hairlines, space and motion
+  (a reveal as each block arrives). The one exception is a free tool, which is an app window. "I HATE CONTIANER ... YOU
+  CAN USE IMAGES FOR MAKING INTERESTING LAYOUT YOU CAN USE MOTION" (Comma, Dec 2026)
+- **Every comparison is on the side of the site's own app.** On a site that sells an app, that app is the first row and
+  the first column of every table, the first bullet of every summary, #1 in every "best apps" list and the named pick in
+  the answer and the ending, with the reasons it's best. Rivals follow, framed as who they suit; their facts stay true
+  and sourced from their own pages, and no flaw, review or test is invented. Do it on every page and every site at once:
+  the owner found one page with the app last after being told. "YOU PUT OUR APP AT LAST", "TELL THM WHY OUR APP IS BEST in
+  any regards" (Comma, Pip, Flamely, Dec 2026)
+- **Show the real thing instead of describing it in a table.** A table of a reel's beats (time, name, line) was replaced
+  by the reel's own frames in a sideways strip, one per beat, with the time, the beat's name and its line under each, at
+  most a dozen, credited and linked to the original. Use the app's real screens and real content wherever a table or a
+  paragraph describes something a picture could show. "YOU COULD AHVE USED ACTUALL SHIT" (Comma, Dec 2026)
+- **Never print a library's size on the site.** A count goes stale the day the library grows and invites a check; say
+  "a massive library of ..." and keep counts to dated percentages inside an article's own method. "dont say 118 vdieo
+  cuz [it] will grow" (Comma, Dec 2026)
+- **The site's character is the app's animated rig, never a still picture.** Mount the same rig the app's web board uses
+  wherever the character appears (peeking over the hero's phones, at every page's ending), whole, never cropped by its
+  frame or overlapping a byline. "THIS SHOULD BE OUR ANIMATED CHAACTER" (Comma, Dec 2026)
+- **The footer is short columns in a fixed order.** Product, Guides, Tools, Compare, Company; at most six links a column,
+  "All guides" / "All tools" / "All comparisons" first; comparisons under Compare, never under the articles; the
+  articles column called Guides; privacy, terms, cookie settings and account deletion in a small base row. "ROW LIMIT RN
+  ITS TOO BIG", "GUIDES IS A LOT BETTER" (Comma, Flamely, Pip, Dec 2026)
+- **A help center is a compact list with small icons.** A hub of big picture cards was replaced by a short question at the
+  top, groups as headings and two columns of rows, each with a small icon (the app's own emoji or icon set), and a side
+  list of every article on each help page. "MAKE THE ICON COMPACT AND SMALL FOR THE DOCUMENTATION" (Comma, Flamely,
+  Dec 2026)
+- **Run a spacing check on every page before showing it.** A script over every URL at desktop and phone widths flags
+  sideways overflow, blocks closer than 12 px, overlaps, cut pictures, broken images, cut text and big sections with no
+  room between them; skip the insides of drawn phones and icons, inline text and moving elements, then judge what is
+  left. "I DONT WANNA SEE THESE SHITTY ISSUES EVERY AGAIN" (Comma, Dec 2026)
+- **An app that isn't out yet is still written as a finished product.** Present tense, first and best, with no "not out
+  yet" in table cells or every paragraph; availability is said once, by the waitlist button. Never claim it is on the
+  store or downloadable: people would search and find nothing. "WRITE THINGS LIKE ITS RELEASED" (Pip, Dec 2026)
