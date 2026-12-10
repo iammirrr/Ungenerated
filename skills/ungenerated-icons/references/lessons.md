@@ -213,5 +213,6 @@ it came from. Comma's own look (its palette, its clapperboard character) appears
     His rule: a comparison is the two apps' icons side by side (the brand's character between them is welcome); a
     roundup is the apps' icons in a row, "really nice icon-based stuff", on one plain base at most; a guide gets "one
     or two elements", three big ones at most, never the whole method drawn out. The point comes from choosing the
-    right element (a stopped timer, a word stamp, a three-second ring), not from adding parts. Keep each site's own
-    style; a product about data may use its own charts and timers. (Dec 2026)
+    right element (a stopped timer, a word stamp, a three-second ring), not from adding parts, and every cover has one
+    focal point (his note: "too much visual clutter, no focal point"). Keep each site's own style; a product about data
+    may use its own charts and timers. (Dec 2026)
