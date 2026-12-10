@@ -608,6 +608,15 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   (Comma, Nov 2026)
 - **A picker of kinds fits one screen.** Story, opinion, how-to: aligned rows, a few words each, the app's own icons, no
   scrolling. (Comma, Nov 2026)
+- **A prompt the app hands over is shown on the page, with Copy under it, never only a Copy button.** People
+  won't paste words they haven't read. (Comma, Dec 2026)
+- **An editing prompt built from someone else's video gives its idea, look and rhythm, never its clock times.** The
+  user's footage runs differently, so "cut at 2.0 s" defeats the point. Say how fast it cuts, where it holds and how
+  it spaces things, then tell the editor to fit the cuts to the user's own footage and words. (Comma, Dec 2026)
+- **When a breakdown of a video names its song, link to the song, never host it.** Identify it from the audio
+  (Shazam-style), show title and artist with a link to it on YouTube, and show nothing when no match is found. A copy
+  of the music on your own servers is the biggest copyright risk in the whole system. (Comma, Dec 2026)
+
 ## Porting to native
 
 - **Port UI and motion first, one section at a time; wire services last.** "For all the
