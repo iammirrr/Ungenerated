@@ -191,3 +191,15 @@ it came from. Comma's own look (its palette, its clapperboard character) appears
     made words unreadable, and a painted floor that didn't start exactly where the words start put the title on the
     clouds. (Comma, Dec 2026)
 
+51. **Comparison thumbnails show each app's real App Store icon, our own included, cut to the icon shape and lined up
+    by code.** The owner's rule for article covers: "if you are comparing two applications, even if it's our own
+    application ... use these iPhone type icons ... really nicely aligned", and "do not make it very obviously AI ...
+    less cluttered". What worked: an image model makes only a plain background and one object on transparency; code
+    places the real icons (a superellipse mask, equal sizes, one baseline or one die-cut sticker edge), the brand's real
+    character, and the spacing, so every cover in a look lines up and a new article needs one new object. Three
+    layouts covered every site: huge icons running off both edges with the character between them, a level row like a
+    store shelf, and tilted stickers. (Dec 2026)
+52. **Check the maker of every App Store search hit before using its icon.** Searching by name returned a third-party
+    "Unity Hub", the legacy Toggl app and a different teleprompter than the one named; look up by the app's id and keep
+    its maker beside it in the source list. A brand with no store app (an engine, a desktop-only app) gets its official
+    press mark on a plain tile, and the page says so. (Dec 2026)
