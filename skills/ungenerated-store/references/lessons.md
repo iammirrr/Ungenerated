@@ -320,3 +320,12 @@ screenshot and trailer lessons is in `references/screenshots-lessons.md` and `re
   names an app on the next question ("is there an app for that?") only when other trusted pages (store pages, videos,
   lists, forums) already mention it, so those mentions are earned, never bought. "if somebody asks, bro, how do I write
   my scripts? ... is there any app for that? It points toward our app." (Comma, Dec 2026)
+- **A free web tool is the app's own core screen, not a questionnaire.** A free script writer that asked one question
+  per beat got "our classic interface not question or anything its like free writing": a title, numbered lines written
+  freely, the length clock, the app's exact parts and words. Add the one thing a browser needs, a file to keep
+  ("give me way to download it"), keep everything in the browser, and test it with real keys: Return, Backspace at a
+  line's start, a pasted page of lines. (Comma, Dec 2026)
+- **Each free tool gets its own stage, and the tools page shows each tool as itself.** Plain text cards in a grid read
+  as a list of links. Open each tool wider than the article around it, built from the app's parts (the idea bubble,
+  the topic card that spins, the big timer), and give its hub card a small drawing of the tool, words as bars and only
+  real numbers. "please completely make unique and nice pages for them" (Comma, Dec 2026)
