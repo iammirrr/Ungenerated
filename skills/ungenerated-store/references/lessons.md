@@ -350,3 +350,27 @@ screenshot and trailer lessons is in `references/screenshots-lessons.md` and `re
 - **Icons only where a table lists apps.** Matching cell text to app names put a teleprompter app's icon on a feature
   row called "Teleprompter". Add icons to a table's app column, or to its column heads when the first head is empty,
   and nowhere else. (Comma, Dec 2026)
+- **A colour the owner bans goes everywhere at once.** Logging "no green" and changing only the covers left green
+  highlights, panels, status ticks and a feedback board's dots on the site, and the owner saw them first. Search every
+  stylesheet, page and script by hue (not by colour name), swap the token and every hard-coded value, then look again.
+  An app colour that means something inside the app (its green for your own words) doesn't carry to the website: the
+  site keeps its one accent. "REMOVE THE GREEN BACKGORUND", then "WHY YOU ADDIN GREEN ?" (Comma, Dec 2026)
+- **Every page gets a thumbnail, from one line of data, in at most two looks.** Blog posts, help pages, tools, hubs,
+  the home page: each gets a minimal cover (one object or one pair, no words, nothing cropped) used on its card, under
+  its title, as its 1200 x 630 share image and as the image in its structured data. Two looks that alternate read as a
+  set; a third reads as noise. "BLOGS NEED THUBNIALS", "THUBNIAL MADE FOR ALL", "NEED TO BE MINIMAL AND NICE", "MAKE IT
+  ATELAST 2 types" (Comma, Dec 2026)
+- **Comparison pages are switch pages, written for the AI answer.** Model them on a well-made "X alternative" page: a
+  centred hero that names both apps, a one-line answer under it, the store badge, three short tiles, the app in action
+  (its real screens, one step each), "why people switch" cards, the table with dated prices, questions people ask, and a
+  closing band with the badge. Each block answers one question in a sentence an assistant can quote. Do it for every
+  comparison page at once. "LOOK FROM AEO OF PRESPECTIREVE ... MAKE EVERYTHIGN FOR ALL" (Comma, Dec 2026)
+- **Audit before anything goes live.** One h1; a title of 70 characters or fewer and a description of 165 or fewer,
+  each unique; a canonical; a share image of the page itself, not the app icon; a large-image card; alt text and a size
+  on every picture; structured data that parses, with dates, author and image on articles; FAQ questions that appear on
+  the page; breadcrumbs; no broken links; the sitemap exactly the indexable pages; llms.txt naming every live page.
+  "DO ADUIT ... MAKE EVERYTHON AEO OPTIMZIED COMPETLELY" (Comma, Dec 2026)
+- **A page about a feature the store version doesn't have stays off the live site.** Not a draft with a chip, not in
+  the hub, the footer, the sitemap or llms.txt; sentences on other pages that point to it are dropped by the build while
+  it waits and come back by themselves when its "ships" mark is deleted. Nothing on the site may promise what the
+  App Store build can't do. (Comma, Dec 2026)
