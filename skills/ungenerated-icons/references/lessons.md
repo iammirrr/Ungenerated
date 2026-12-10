@@ -208,3 +208,10 @@ it came from. Comma's own look (its palette, its clapperboard character) appears
     shows the job or the outcome the article is about (a wall of text against a timed script, a timeline with gaps
     against a full one, flashcards against a word found in a book), drawn as the apps' real parts by code, still one
     idea per cover. Keep the layouts the owner liked and change only the story. (Dec 2026)
+54. **Tell the story with one to three big parts, never a diagram.** The next round showed each article's point with
+    stickers, pen notes, arrows, dotted lines and numbered steps, and the owner called every look "a lot of cluttered".
+    His rule: a comparison is the two apps' icons side by side (the brand's character between them is welcome); a
+    roundup is the apps' icons in a row, "really nice icon-based stuff", on one plain base at most; a guide gets "one
+    or two elements", three big ones at most, never the whole method drawn out. The point comes from choosing the
+    right element (a stopped timer, a word stamp, a three-second ring), not from adding parts. Keep each site's own
+    style; a product about data may use its own charts and timers. (Dec 2026)
