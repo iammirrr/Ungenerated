@@ -216,8 +216,9 @@ it came from. Comma's own look (its palette, its clapperboard character) appears
     right element (a stopped timer, a word stamp, a three-second ring), not from adding parts, and every cover has one
     focal point (his note: "too much visual clutter, no focal point"). Keep each site's own style; a product about data
     may use its own charts and timers. (Dec 2026)
-55. **A comparison never crops a logo, and covers never use small icons.** The calm round was approved ("I love how
+55. **No cover crops a logo, and covers never use small icons.** The calm round was approved ("I love how
     everything looks now") with three fixes: icons running off the frame's edges looked bold, but "cutting off the
     logos ... kills the purpose" of a comparison; small icons in a row lost the point; and the brand's character should
-    be big "so it's really nicely represented". Bleed an icon off the edge only where its mark stays whole, size a row
-    of five to fill the width, and give the character the space of an icon or more. (Dec 2026)
+    be big "so it's really nicely represented". Keep every icon whole inside the frame, a roundup's outer ones too; size
+    a row of five to fill the width; give the character the space of an icon or more. The export crops count as well:
+    a roundup's 4:3 and 1:1 crops cut its outer icons, so list a crop only when every icon stays whole in it. (Dec 2026)
