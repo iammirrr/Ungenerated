@@ -203,3 +203,8 @@ it came from. Comma's own look (its palette, its clapperboard character) appears
     "Unity Hub", the legacy Toggl app and a different teleprompter than the one named; look up by the app's id and keep
     its maker beside it in the source list. A brand with no store app (an engine, a desktop-only app) gets its official
     press mark on a plain tile, and the page says so. (Dec 2026)
+53. **A cover tells the article's point, not only who is in it.** Real icons on a calm background read as a logo wall:
+    the owner liked the minimalism but not "the level of story that it's conveying". Give each cover one scene that
+    shows the job or the outcome the article is about (a wall of text against a timed script, a timeline with gaps
+    against a full one, flashcards against a word found in a book), drawn as the apps' real parts by code, still one
+    idea per cover. Keep the layouts the owner liked and change only the story. (Dec 2026)
