@@ -329,3 +329,24 @@ screenshot and trailer lessons is in `references/screenshots-lessons.md` and `re
   as a list of links. Open each tool wider than the article around it, built from the app's parts (the idea bubble,
   the topic card that spins, the big timer), and give its hub card a small drawing of the tool, words as bars and only
   real numbers. "please completely make unique and nice pages for them" (Comma, Dec 2026)
+- **A free tool is an app window, not an article with a tool inside.** A big headline, a lede and the tool somewhere
+  in a long post read as "a mini blog". Put the tool in a window under the site's bar: the other tools down a side rail
+  (chips on a phone, the current one scrolled into view), the tool's title in a quiet app bar, the tool filling the
+  screen, a small store badge in the rail. The answer box, guide and questions stay in the same HTML under the window,
+  so search and AI assistants read every word. "I WANT TOOL TO FEEL LIKE APPS IT FEEL LIKE MINIBLOG", and of two
+  well-known app sites' tool pages, "I DONT LIKE THE TOOL PART FOR EITHER" (Comma, Dec 2026)
+- **Every comparison page gets its own cover, made from one line of data.** A text-only compare page reads unfinished
+  next to rival sites where every card leads with a picture. Keep one line per page (look, scene: versus, roundup or
+  price, the apps) and let the approved compositor render it from real store icons; show the cover on the hub card,
+  under the title and as the share image (1200 x 630). Rotate the looks so neighbours on the hub differ, and keep every
+  icon whole: a price tag laid over an icon hides it. "YOU NEED TO CREATE THUMBNAILS AND EVERYTHING FOR THESE STUFF"
+  (Comma, Dec 2026)
+- **Pace an article with pictures that each do one job.** The model page puts one every two or three sections: the
+  cover; the key table as a white card on a soft panel the cover's colour; a picture of a section's idea; the mascot on a
+  pale panel before the short product paragraph; a closing panel with a big title, the buttons and the mascot. Build the
+  slots into the template (an On this page box after the short answer, the app's real screen rising from a tinted panel
+  after the first section that names it) so every page gets them. "LOOK HOW THE HELL THEY HAVE REALLY NICE STRUCTURE
+  IMAGES WITHIN SO YOU ARE LEARNING TO UNDERSTAND THESE LITTLE THINGS" (Comma, Dec 2026)
+- **Icons only where a table lists apps.** Matching cell text to app names put a teleprompter app's icon on a feature
+  row called "Teleprompter". Add icons to a table's app column, or to its column heads when the first head is empty,
+  and nowhere else. (Comma, Dec 2026)
