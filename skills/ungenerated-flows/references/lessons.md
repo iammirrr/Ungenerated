@@ -803,7 +803,8 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   listed connector a permanent page (`claude.ai/directory/connectors/<slug>`); ChatGPT's app page is
   `chatgpt.com/plugins/<id>`. Keep those behind your own short address (`/connect/<assistant>`) so the next move needs
   no app update. A plugin and its connector are two listings in Claude's directory by design: pair them in the
-  developer portal, and give the plugin its picture there (the directory doesn't read one from the plugin's files).
+  developer portal. An `icon` in plugin.json isn't a documented field, and Comma's plugin listed with a blank picture
+  while its connector showed its icon: look for the picture in the portal.
   (Comma, Dec 2026)
 
 - **Approved is not published, and publishing opens the door to strangers.** An assistant directory's approval waits
