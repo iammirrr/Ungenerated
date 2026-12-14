@@ -255,3 +255,7 @@ tracker; Pip; CutRoom, a video editor). Each one transfers to any app. Best firs
 - **When the owner asks to see a web flow, render the real page code for every state, in each host and size, and
   look at each shot before calling it fixed.** Doing that found six faults a description had missed: a hidden Pro
   card, a reflow after approving, sign-in buttons below the fold on a laptop, a dead button left live. (Comma, Dec 2026)
+- **A name on a choice card may wrap; it may never run past the card.** "ChatGPT and Codex" was set on one line and ran
+  out of its card ("leaking out from the containers"). Let card names wrap, balanced, at a size that keeps them on one
+  line at the common width; measure the words, not the box, at the narrowest width you ship. And line choice rows and
+  grids up with the main button's edges, not a narrower inner margin. (Comma, Dec 2026)

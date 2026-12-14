@@ -992,6 +992,22 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   computer" visible: a laptop where the phone was, one short address to open there, or a code on the computer's
   sign-in page that the signed-in phone scans (the way messaging apps link their web version). Offer them side by
   side, beside today's screen, before building any. (Comma, Nov 2026)
+- **Disconnected means gone from the list.** The settings list of connected assistants shows only live connections: a
+  disconnect takes the assistant's card away and puts its "Add <assistant>" row back, wherever the disconnect happened
+  (in the app, in the assistant, on another device). Rows that say "Disconnected" or "Ended" read as still connected:
+  the owner disconnected two assistants, saw both still listed and called it "pretty weird". What they saved stays.
+  (Comma, Dec 2026)
+- **Every assistant is offered the same way.** One button per assistant, "Add to <assistant>", opening the app's own
+  listing or connector page there, and "Copy link" in the same place for each. A second assistant with different parts
+  (a "send it to my computer" button, a different row of steps) made the owner ask why one "is very different".
+  (Comma, Dec 2026)
+- **Say what connecting gives, not the steps they'll press there.** A row drawing the other app's buttons in order
+  (Connect, Continue with Apple, Allow) was cut as noise: the screen keeps one line of the result ("Ask it for a script.
+  It lands in the app, ready to film."), and the steps play only on the device picture after the tap. (Comma, Dec 2026)
+- **Wordy but liked: three variations of the same layout, each in every state.** When the owner likes a screen's layout
+  but finds it text-heavy, keep the layout and vary only the words-to-icons balance (the same cards with fewer words;
+  columns of the app's own icons with one word each; icons only, the device picture doing the rest), and render each
+  variation once per choice the person can make, so they compare like with like. (Comma, Dec 2026)
 
 ## Foldables
 
