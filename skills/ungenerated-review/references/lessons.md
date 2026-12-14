@@ -259,3 +259,9 @@ tracker; Pip; CutRoom, a video editor). Each one transfers to any app. Best firs
   out of its card ("leaking out from the containers"). Let card names wrap, balanced, at a size that keeps them on one
   line at the common width; measure the words, not the box, at the narrowest width you ship. And line choice rows and
   grids up with the main button's edges, not a narrower inner margin. (Comma, Dec 2026)
+- **When the owner mixes two variations, build exactly that mix and retire the rest.** Shown three layouts of one screen,
+  the owner picked "the boxes of the second one ... the minimalism and straightforward format" of the third. Build the
+  third's layout with the second's part dropped in unchanged (the choice boxes, not bare icons), make it the real screen on
+  the board and in the app in the same round, and take the other variations off the board; keep their pictures on the
+  notes page for the record. Bare icons as a choice read weaker than boxes with a tick: a box says "pick one" at a glance.
+  (Comma, Dec 2026)
