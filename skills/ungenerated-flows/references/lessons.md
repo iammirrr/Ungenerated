@@ -1104,3 +1104,10 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   below the fold under a pinned Allow is never read; one line above Allow is. (Comma, Dec 2026)
 - **When a code expires, its replacement takes the dead control's exact spot,** and the old QR fades so it can't be
   scanned. Never leave the dead button live. (Comma, Dec 2026)
+- **"Edit it like that reel" means its taste, never its timeline.** A guide that says "match these exactly" and lists the
+  original's moves second by second breaks on anyone's own footage. Hand over how frames look, how text and pictures come
+  in and go out, transitions and pace, and let their own story, timing and material (a folder the assistant can read)
+  decide where each move goes. (Comma, Dec 2026)
+- **Before blaming a link for opening the browser, read the target app's apple-app-site-association.** The assistant's
+  app claimed its directory paths, so the link was right; iOS remembers "open in Safari" per domain once someone taps the
+  top-right breadcrumb, and a long-press › Open in the app resets it. (Comma, Dec 2026)

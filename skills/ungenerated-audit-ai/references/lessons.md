@@ -192,3 +192,17 @@ Lessons from building AI into Comma (an iOS app that helps people write short vi
 - **Copying a format word for word still has to make sense.** At a high "closeness", swapping only the topic words in another
   creator's sentences produced nonsense on unrelated subjects; keep each sentence's frame and change whatever would make it
   false or meaningless. (Comma, Nov 2026)
+- **Test a writer the way users hit it: many runs per case, marked, before and after.** One good sample hid a 100% failure
+  rate. Turn each user report into cases (a five-word idea, a full brain dump, a shape far from the goal, zero context),
+  send each through the app's own request about a dozen times, and have a stronger model mark every script for format,
+  made-up claims and quality. A change ships only if it beats the last run. About $2 for 120 scripts. (Comma, Dec 2026)
+- **A borrowed format lends its frames, never its facts.** At high closeness the source's sentences carry its claims
+  ("today I launched", "still early", revenue numbers) onto the user's product. Say in the prompt that a product's
+  features, status and numbers come only from the user, and that an untold fact becomes a named blank, never a guess.
+  (Comma, Dec 2026)
+- **The user's "how will you film it" answer must reach every writing path.** One path read it and another ignored it,
+  so a words-on-screen request came back as a voice-over. Grep every prompt builder for the answer before calling a
+  format feature done. (Comma, Dec 2026)
+- **A short idea needs short honest lines, not the source's word count.** Asking for "about N words like the original"
+  from five words of input produced filler that sounds like content ("here's the idea behind it, in plain words").
+  Drop the length target when the user gave little. (Comma, Dec 2026)
