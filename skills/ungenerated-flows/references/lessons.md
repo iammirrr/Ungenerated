@@ -795,6 +795,16 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   pages, want a setup page, a privacy page, support and an icon, and need a reviewer login. Sign in with Apple can't
   be shared with a reviewer, so a second provider (Google, with a dedicated reviewer account on a comped plan) is part
   of the listing work. (Comma, Nov 2026)
+- **The day a directory listing is live, every connect button opens the listing, and the custom-connector link goes.**
+  A pre-filled "add custom connector" form is a stopgap while the listing is in review; once it's published, the owner
+  reads it as a workaround ("why are you using any custom connector? ... we have my published application"), and the
+  connection shows as Custom instead of the app's named card. Swap it everywhere at once: the app's buttons and Copy
+  link, its demo of what happens next, the website's connect and help pages, and any short redirect. Claude gives a
+  listed connector a permanent page (`claude.ai/directory/connectors/<slug>`); ChatGPT's app page is
+  `chatgpt.com/plugins/<id>`. Keep those behind your own short address (`/connect/<assistant>`) so the next move needs
+  no app update. A plugin and its connector are two listings in Claude's directory by design: pair them in the
+  developer portal, and give the plugin its picture there (the directory doesn't read one from the plugin's files).
+  (Comma, Dec 2026)
 
 - **Approved is not published, and publishing opens the door to strangers.** An assistant directory's approval waits
   for the owner's Publish. Before pressing it, walk the path a stranger takes from the listing: no account yet, no
