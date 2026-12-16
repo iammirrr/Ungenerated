@@ -1111,3 +1111,9 @@ disagreed, the newer one is here and the condition is said. Best first within ea
 - **Before blaming a link for opening the browser, read the target app's apple-app-site-association.** The assistant's
   app claimed its directory paths, so the link was right; iOS remembers "open in Safari" per domain once someone taps the
   top-right breadcrumb, and a long-press › Open in the app resets it. (Comma, Dec 2026)
+- **A tablet and an open foldable share one two-page layout, chosen by width.** Key it on regular width plus room for two
+  pages a phone wide (about 720 pt), never on the device or the orientation: an iPad held upright is two pages of 372 to
+  516 pt, the open foldable two beside its fold. What's asked goes big on the left page and the phone's own screen on the
+  right; a film or story with nothing to put on the left sits in the middle on a tablet and on the right page of a
+  foldable (never across the fold); a flow that is one mood (cancelling) takes both pages under one background. Then
+  turning the phone app universal is mostly a build setting. (Comma, Dec 2026)

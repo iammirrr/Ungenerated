@@ -23,3 +23,7 @@ Each lesson is a rule in `references/screenshots.md`; the transferable ones are 
 Other things he cared about: big bold type, never small text; reels that look like reels (tall, likes, handle); a
 different real example on each screenshot; the app's own icons ("I hate the icon of the stars"); cards on one line;
 the character still; HD pictures; a true-to-app version under each, from the real app.
+- **A tablet's or a foldable's screenshots show the app, not the hardware.** Draw every large device the way the tablet set
+  is drawn: a thin light frame at that device's own screen shape, the app filling it. Never the maker's heavy bezels, and
+  never a closed and an open device side by side in one picture; a foldable gets at most one soft fold line across its
+  open screen, so it reads as that device. "we are not marketing product, we are marketing our app" (Comma, Dec 2026)
