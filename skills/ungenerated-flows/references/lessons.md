@@ -1119,3 +1119,9 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   middle. Sheets and full-screen covers get the same frame inside a page-sized sheet, and anything that reads the screen
   directly (the keyboard's top edge, confetti from the corners) maps into the scaled phone's points. The two-page book
   belongs only on an open foldable, where the fold makes it read as a book. (Comma, Dec 2026)
+- **Once the whole app is scaled, audit every place that mixes screen points with the view's own points.** A scaled
+  tablet passed its taps but failed every drag: the finger arrived in the list's own points while the delete zone was
+  measured on screen, so a beat dropped on "Drop here to delete" moved instead, and confetti and toasts landed off by the
+  scale. Search for global frames, screen bounds and window conversions; convert with the view's own ratio (global width
+  over its own width), since a sheet can be scaled differently from the root. Then run the drag and press tests on the
+  tablet itself: taps alone prove nothing about coordinates. (Comma, Dec 2026)
