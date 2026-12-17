@@ -17,6 +17,9 @@ accessible, and proven to work on the real thing.
 
 2. **Take real screenshots and look at them.** Real time, never headless virtual time: at rest,
    mid-motion, light and dark, the smallest phone. Read [visual-qa.md](references/visual-qa.md).
+   Then every device the app runs on: the tablet upright and sideways, the foldable closed and
+   open, every screen, with the sideways column edges checked in pixels. Read `ungenerated-flows`
+   › [devices.md](../ungenerated-flows/references/devices.md) § the device pass.
 
 3. **Run the accessibility pass.** Contrast, tap targets, scaling text, Reduce Motion, labels.
    Read [accessibility-pass.md](references/accessibility-pass.md).
@@ -41,6 +44,8 @@ accessible, and proven to work on the real thing.
 - Never ship a fake success (stub sign-in, fake purchase, stand-in lines): it is worse than an
   honest error.
 - Never test on the owner's real account or leave test data in their space.
+- Never show a round checked on the phone alone when the app also runs on tablets or foldables:
+  the owner may not own those devices and relies on your pictures of every screen on each.
 - Never run more than one simulator, or tests in parallel on it.
 - Never let a tell through because it is small: small text, a sparkle, a shadow behind an icon are
   each enough to read as generated.
@@ -57,6 +62,7 @@ accessible, and proven to work on the real thing.
 | Ticking a screen off before showing it | [no-slop-checklist.md](references/no-slop-checklist.md) |
 | Wanting the visual, motion, copy and data rules in prose | [no-slop.md](references/no-slop.md) |
 | Taking and reading screenshots and motion frames | [visual-qa.md](references/visual-qa.md) |
+| Checking tablets and foldables, every screen | `ungenerated-flows` › [devices.md](../ungenerated-flows/references/devices.md) |
 | Checking accessibility | [accessibility-pass.md](references/accessibility-pass.md) |
 | Proving a flow works before calling it done | [check-order.md](references/check-order.md) |
 | Taking feedback and running a round | [design-review.md](references/design-review.md) |

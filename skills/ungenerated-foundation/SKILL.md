@@ -12,6 +12,9 @@ Start here: the concept, the research and the kit come before any screen, and th
 1. **Write the concept on one page.**
    The angle, the one person, the promise, the hero object, the feature map, what it is not.
    Name the product's pillars and say which one the app is about. Read `references/app-concept.md`.
+   List every device it will run on and every state of each (the phone's smallest and largest, a tablet upright
+   and sideways, a foldable closed and open): the store asks for all of them. Read `ungenerated-flows` ›
+   `references/devices.md` § Decide at the start.
 2. **Research real top apps for flow, never visuals.**
    Use the Appllama MCP when it is connected (walk the top apps in the category screen by screen), the owner's screenshots, or the pattern notes. Take order, mechanics and pacing; never colours, layouts or mascots. Tell the owner which apps you studied. Read `references/app-research.md` and `references/app-research-patterns.md`.
 3. **Ask for what already exists.**

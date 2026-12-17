@@ -1,6 +1,6 @@
 ---
 name: ungenerated-flows
-description: Design a mobile app's whole journey on a live board, then carry it into the native app. Scaffolds the board (every screen a working, animated phone in journey order, Pick and Note on each card, Play the flow), designs every flow in order (opening hook, onboarding questions, story, plan reveal, sign-in, consent and AI permission, paywall and one-time offer, setup and tour, the app's own screens, AI writing and usage, feedback board, cancel flow, account deletion), each with its rules, where it lives, its analytics events and the mistakes made building it, and ports the approved board to SwiftUI or Compose so it moves exactly like the board. Use when someone says "design the onboarding", "make a board", "show me all the screens", "build the paywall", "add a cancel flow", "sign in with Apple", "AI permission popup", "show AI usage", "exit offer", "delete account", "feedback board", "port the board to SwiftUI", or "the app doesn't feel like the board".
+description: Design a mobile app's whole journey on a live board, then carry it into the native app. Scaffolds the board (every screen a working, animated phone in journey order, Pick and Note on each card, Play the flow), designs every flow in order (opening hook, onboarding questions, story, plan reveal, sign-in, consent and AI permission, paywall and one-time offer, setup and tour, the app's own screens, AI writing and usage, feedback board, cancel flow, account deletion), each with its rules, where it lives, its analytics events and the mistakes made building it, and ports the approved board to SwiftUI or Compose so it moves exactly like the board, then makes it right on every device (tablets upright and sideways, foldables closed and open). Use when someone says "design the onboarding", "make a board", "show me all the screens", "build the paywall", "add a cancel flow", "sign in with Apple", "AI permission popup", "show AI usage", "exit offer", "delete account", "feedback board", "port the board to SwiftUI", "make it work on iPad", "design for foldables", "the iPad looks weird", or "the app doesn't feel like the board".
 ---
 
 # Flows: the board and every flow on it
@@ -43,7 +43,13 @@ and counts, never the person's own words.
    the code is in [board-to-app-swiftui-engine.md](references/board-to-app-swiftui-engine.md) and
    [board-to-app-css-in-swiftui.md](references/board-to-app-css-in-swiftui.md).
 
-4. **Check every flow end to end before calling it done:** tap tests, the events in the analytics
+4. **Lay it out for every device and run the device pass.** On a tablet the phone app is made
+   bigger (a tall phone scaled to the screen, a column sideways), an open foldable is a two-page
+   book, a closed one is a short phone. Then picture every screen on every device, run the tap,
+   drag and hold tests on each, and show the owner one page with every screen per device. Read
+   [devices.md](references/devices.md).
+
+5. **Check every flow end to end before calling it done:** tap tests, the events in the analytics
    tool, the database and the money, then screenshots looked at. Read `ungenerated-review` ›
    check-order (references/check-order.md).
 
@@ -71,6 +77,8 @@ and counts, never the person's own words.
 - Never write native code for a screen that isn't approved on the board, and never ship the test
   bar in a build anyone else uses.
 - Never leave a cut screen in the code, or a board note unapplied in the app.
+- Never call a screen done on the phone alone: a tablet or a foldable that shows phone-sized parts
+  on a big screen, a background stopping in a box, or a footer over a list fails the device pass.
 
 ## Read when
 
@@ -96,6 +104,7 @@ and counts, never the person's own words.
 | Designing account deletion | [account-deletion.md](references/account-deletion.md) |
 | Porting a board section to SwiftUI or Compose | [board-to-app.md](references/board-to-app.md), [board-to-app-swiftui-engine.md](references/board-to-app-swiftui-engine.md), [board-to-app-css-in-swiftui.md](references/board-to-app-css-in-swiftui.md) |
 | Mapping tokens, parts and motion to native | [native-port.md](references/native-port.md) |
+| Making the app right on tablets and foldables (iPad, folding phones) | [devices.md](references/devices.md) |
 | Wondering why a rule exists | [lessons.md](references/lessons.md) |
 
 ## Works with

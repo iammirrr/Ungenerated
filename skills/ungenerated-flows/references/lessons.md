@@ -1140,3 +1140,16 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   the bottom sat on top of a list row on a shorter screen (a foldable's cover screen) while it looked fine on the phone.
   Put the footer below the scroll view in a stack, as the neighbouring screens do; check every screen on the shortest
   display you support. (Comma, Dec 2026)
+- **The device pass is a standard, not a fix-up.** Every screen pictured on the phone, the foldable closed and open and the
+  tablet upright and sideways, tested on each, fixed until nothing had odd spacing, and shown on one page with each screen
+  as a row of devices: "this shit is actually lovely ... make it optimized for these very niche designs and niche devices
+  ... that makes every good designer differentiated from a bad designer". The method is [devices.md](devices.md); run it
+  for every app, from the first round. (Comma, Dec 2026)
+- **A test that offsets by the phone's points scales them on a tablet.** A drag test held a beat 104 pt above the footer,
+  in the scrolling band on the phone; on the scaled tablet those points fell inside the delete zone once dropping there
+  worked, so the beat was deleted instead of carried. Multiply by the scale (`max(1, height / 880)`) before failing the
+  app. (Comma, Dec 2026)
+- **A paywall's perks are a carousel that keeps going, not a list to read.** "there's a list of ... things you can do ...
+  make it through as a carousel that kind of like goes on and on. So ... people can see that". The perks become cards with
+  their painted icons, drifting on their own and swipeable, never a dotted feature carousel or a text ticker (T24): each
+  card is the app's own part. (Comma, Dec 2026)

@@ -222,3 +222,7 @@ it came from. Comma's own look (its palette, its clapperboard character) appears
     be big "so it's really nicely represented". Keep every icon whole inside the frame, a roundup's outer ones too; size
     a row of five to fill the width; give the character the space of an icon or more. The export crops count as well:
     a roundup's 4:3 and 1:1 crops cut its outer icons, so list a crop only when every icon stays whole in it. (Dec 2026)
+- **Briefed is not made.** The paywall's sky (sun, rays, cloud banks) was briefed for the image model and the brief sat in
+  a jobs file for a month, so the code-drawn shapes shipped and the owner called the paywall bad "literally everywhere",
+  worst on the biggest screens, where flat shapes show most. Make the art in the round you brief it, put it into the real
+  screen (board and app) and show it; a brief alone changes nothing the owner sees. (Comma, Dec 2026)
