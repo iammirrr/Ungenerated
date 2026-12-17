@@ -1125,3 +1125,8 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   scale. Search for global frames, screen bounds and window conversions; convert with the view's own ratio (global width
   over its own width), since a sheet can be scaled differently from the root. Then run the drag and press tests on the
   tablet itself: taps alone prove nothing about coordinates. (Comma, Dec 2026)
+- **Sideways, the column holds the content but not the ground.** A sky, a paywall's field or a camera's
+  black drawn as the screen's full background stopped at the scaled column and read as a hard-edged
+  panel on paper. Pass the margin either side down to every full-screen background and let it run to
+  the screen's edges (and spread its moving parts across the wider ground); only text and controls
+  stay in the column. (Comma, Dec 2026)

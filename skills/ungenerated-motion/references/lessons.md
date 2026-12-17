@@ -130,6 +130,12 @@ are examples only.
   cancelled touch (an alert, a call) never runs the end handler, so a hold kept in a flag set on
   change and cleared on end was left running; read the press through the gesture's own state
   (`@GestureState` in SwiftUI) and time the hold on the clock. (Comma, Oct–Nov 2026)
+- **Start a press-and-hold from a long press, never a drag with zero distance.** On an iPad the system's
+  window-move gesture keeps a finger that hasn't moved for about 0.75 s before a still drag sees it, so
+  a two-second hold to delete needed 2.75 s and its short press did nothing at all; phones never show
+  it. A long press with a long minimum and its pressing callback (`onPressingChanged` in SwiftUI)
+  starts at once and also ends when the touch is taken away; keep the seconds on your own timer.
+  Found by timing the test's touch-down against the app's first gesture callback. (Comma, Dec 2026)
 - **Save a reorder only after the lifted item has settled, with animation off; while it is up, the
   list scrolls only at its edges and only the way the finger is going.** Saved while things still
   move, the list jumps on drop, one of the things the owner ruled out. (Comma, Nov 2026)
