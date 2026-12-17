@@ -107,6 +107,14 @@ that is separating); use its bounds for the gap, and window size classes for the
   for it; keep content out from under it.
 - **Notices rest above whatever is docked at the bottom** (a button, the keyboard, the tab bar),
   measured from the docked bar's top edge, never a fixed offset.
+- **A panel that scrolls cuts off whatever stands above its top edge.** A cloud bank drawn as the
+  paper's own edge, poking up out of a panel, vanished on the short screen once that panel became
+  a scroll container, leaving a hard line under the character. On a display where the panel
+  scrolls, move the decoration into the ground behind it, its foot painted the panel's colour.
+- **Measure the leftover room on every display.** A spacer between the content and the button
+  grows silently whenever a part gets shorter. Read its height on each device; past about 20 pt
+  give the room to the art at the top (a taller sky, a bigger character) or to the parts, never
+  leave it as a gap over the button.
 
 ## 5. What breaks when the app is scaled
 

@@ -1153,3 +1153,11 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   make it through as a carousel that kind of like goes on and on. So ... people can see that". The perks become cards with
   their painted icons, drifting on their own and swipeable, never a dotted feature carousel or a text ticker (T24): each
   card is the app's own part. (Comma, Dec 2026)
+- **Painted art replaces drawn layers one for one.** Asked for "images a little bit better, so like sun ... clouds, and put
+  them into the actual paywall", after two painted rounds were turned down (thin strips over the code sky, then a full
+  painted scene per screen). What worked: one picture per layer from the image model (sun, far bank, near bank, two
+  passing clouds), each cut out and dropped into the place the drawn layer held, moving the same way, so the screen keeps
+  its own composition and only the material gets richer. Keep a switch back to the drawn sky to compare. (Comma, Dec 2026)
+- **When a part gets shorter, its room goes somewhere on purpose.** A perks list became a one-row carousel and left 40 to
+  80 pt of empty paper above the paywall's button on every device. Give it to the art (taller sky, bigger character) and
+  measure the spacer on each display until it's under about 20 pt. (Comma, Dec 2026)
