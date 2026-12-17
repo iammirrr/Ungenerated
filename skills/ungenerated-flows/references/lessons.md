@@ -1160,4 +1160,13 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   its own composition and only the material gets richer. Keep a switch back to the drawn sky to compare. (Comma, Dec 2026)
 - **When a part gets shorter, its room goes somewhere on purpose.** A perks list became a one-row carousel and left 40 to
   80 pt of empty paper above the paywall's button on every device. Give it to the art (taller sky, bigger character) and
-  measure the spacer on each display until it's under about 20 pt. (Comma, Dec 2026)
+  measure the spacer on each display until it's under about 20 pt. Don't cap the art's height at what fits the phone: a
+  maximum brought the gap back on the tablet (laid out as a taller phone); let the hero take all the content doesn't
+  need. (Comma, Dec 2026)
+- **Painted art whose foot fades into the paper lies over the paper's top.** A painted cloud bank was the paper's edge, its
+  foot turning paper-coloured about 40 pt down. Behind the paper it met a hard line where the paper began; over the paper
+  it covered the first line of content. What worked: the bank in the background at the paper's edge, the paper's flat
+  fill starting below where the fade ends, and a strip of paper in the background for what the paper doesn't reach (a
+  foldable's side column, a tablet's sides). Place such a layer from the value that set the paper, not from a nested
+  geometry reader: in a layer that ignored the safe area one measured short, and the bank stopped above the screen's
+  foot. (Comma, Dec 2026)
