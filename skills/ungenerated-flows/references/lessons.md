@@ -1130,3 +1130,13 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   panel on paper. Pass the margin either side down to every full-screen background and let it run to
   the screen's edges (and spread its moving parts across the wider ground); only text and controls
   stay in the column. (Comma, Dec 2026)
+- **Check the sideways edges in a picture, close up, after the fix.** A pushed screen is clipped to the column by its
+  navigation container, so its ground has to be drawn a second time behind the column. That second drawing must be a
+  fresh instance with the same settings, never a copy of the live one: the copy carried its animation state from before
+  it appeared, so everything that fades in (the sun, the rays, the low clouds) was missing either side and the column
+  still showed as a box. Dims behind sheets and popups run to the edges too. Compare a strip of pixels just inside and
+  just outside each column edge; the eye at thumbnail size misses it. (Comma, Dec 2026)
+- **A footer pinned over a scrolling list needs a backing, or it belongs under the list.** A plain text link pinned to
+  the bottom sat on top of a list row on a shorter screen (a foldable's cover screen) while it looked fine on the phone.
+  Put the footer below the scroll view in a stack, as the neighbouring screens do; check every screen on the shortest
+  display you support. (Comma, Dec 2026)
