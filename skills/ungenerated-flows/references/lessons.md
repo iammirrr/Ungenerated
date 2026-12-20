@@ -152,7 +152,19 @@ disagreed, the newer one is here and the condition is said. Best first within ea
 - **Never label the person.** "There is no true creator category. Generalizing things that don't
   exist is what AI does." Talk about their time and their work. (Comma, Oct 2026)
 - **Fewer questions up front.** Configuration (rhythm, hours, goals) moves into setup after the
-  paywall: "put this in setup." (Comma, Oct 2026)
+  paywall: "put this in setup." (Comma, Oct 2026; cut further, next entry, Dec 2026)
+- **When nobody converts, cut the onboarding to what the product uses, and make the personal questions optional and
+  later.** A real funnel: 37 watched the opening, 22 finished the questions, 10 reached the try-it step, 3 finished
+  setup, 1 bought. The owner: "right now we are not getting any conversions ... minimize the onboarding", and of the
+  personal questions: "this all this personal data can be filled in in the settings ... if people want to give their
+  data, we are happy to take it. But if they are not, then who are we to question them." Kept: only the questions the
+  product uses (what they make, how often they post, where they found the app). Moved: age, follower count and
+  platforms became optional "Make it yours" rows in Settings, plus one card after sign-up that asks once and never
+  comes back. Cut: the celebration screens and the "you'll save X hours" screens before the paywall. The story is sped
+  up, not cut. Two safeguards: the cut screens' answers stay stored wherever people give them later, and every reader
+  of an answer has a fallback, so nothing shows blank for someone who skipped; and someone midway through, on a screen
+  that no longer exists, resumes on the next one that still exists. The screens are removed; their answers and the
+  fallbacks stay. (Comma, 20 Dec 2026)
 - **Onboarding never sends people out of the app to do a chore; it teaches a system feature by
   doing it once on the real path.** A screen that told them to copy a link and paste it back was
   removed; the share sheet and the widget gallery are shown step by step, then done for real:
@@ -162,6 +174,15 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   read the steps off a simulator with a UI test. A reminder follows them out only if notifications
   are already allowed, and on return the app checks that the widget is really there (WidgetKit's
   current configurations), then moves on or shows the steps again. (Comma, Oct 2026)
+- **Asked to do the widget and shortcuts "right away", do everything the platform really allows, and say plainly what
+  it doesn't.** "Is it possible to just do it right away? ... from the onboarding ... shortcuts." As of the iOS 27 SDK
+  there is still no API for an app to add a Home Screen widget, so nothing pretends there is (no faked sheet, no
+  "added!"). What does work: App Shortcuts (AppIntents) work from install with no setup (Siri, Spotlight, the Action
+  button), so the onboarding shows them already on instead of teaching a path; the widget step detects the widget with
+  `WidgetCenter.currentConfigurations()` when the person comes back, ticks the step and moves on; and the app is also
+  offered as a Control Center control and in the Lock Screen widget sizes. One trap: Apple's `ShortcutsLink` button
+  truncated its label to two letters and an ellipsis inside a narrow row on every device, so use it only where it has a
+  full-width row of its own. (Comma, 20 Dec 2026)
 - **When a guide shows another app's or the system's screens, draw only what every phone has.** The
   share sheet differs from phone to phone, so draw it plainly, name only the control they tap and
   show both places the app can be (the end of the row, or under More); finding it took the owner a
@@ -314,6 +335,13 @@ disagreed, the newer one is here and the condition is said. Best first within ea
 - **Limit posting on an in-app feedback board.** "People can post 10 ideas ... that would be
   disaster": one open idea per person, similar ideas shown before posting so they vote instead,
   reached from Settings › About › Help us improve; the same board on the web. (Pip, Nov 2026)
+- **The feedback board inside the app is the website's board, with every state drawn.** Top posts first, by votes; a
+  tap votes and a second tap takes the vote back; an idea or a bug can be posted without a name, and the person's own
+  post sits on top until it has been read (others see it once approved, as in
+  [feedback-board.md](feedback-board.md)). Loading, empty, offline and failing each say so in words and carry Try
+  again: a blank list reads as a broken app. Analytics events record that someone voted or posted and which kind, never
+  the words. Tests run on an in-memory fixture, never the live board, so a run can't post rows or move counts that real
+  people see. (Comma, 20 Dec 2026)
 
 - **Cancel goes all the way, with "Keep my plan" at every step.** What they made → why → one
   follow-up → one real offer → the store's own sheet → goodbye with dates: "MAKE THE FULL CANCEL
@@ -578,6 +606,16 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   page and the paywall have it), pages about concepts the product dropped, and anything for a feature this release
   doesn't have read as junk. The setting for an onboarding answer reuses the onboarding's own screen, without the tab
   bar. "REMOVE USELESS STUFF FROM SETTING" (Comma, Nov 2026)
+- **Settings put each thing in one place, in sections a person can scan.** Privacy sat under its own row and again
+  under About: "If I click on about, I can still see privacy policy ... why would we have double privacy policy ... a
+  section better section-wise." The grouping that worked: Account; Preferences; the personal questions (optional);
+  Progress; Help and about (Help, Feedback board, About); Your data (Export, Privacy, Delete). Privacy holds the short
+  promises, the analytics switch and the policy; About holds the version, terms, credits and licences. After regrouping,
+  list every row and link and check that none repeats: each link exists exactly once. (Comma, 20 Dec 2026)
+- **A settings top the owner loved: the person, then their week.** Their name set big behind the app's character on a
+  small painted stage (a tap on it, or on the pencil, renames it), "since <month>", three counts each with a picture,
+  and a "This week" strip. Help answers before it asks: one search, quick answers that open in place with "Did this
+  help? Yes / No", guides with pictures, and "Write to us" last. (Comma, 20 Dec 2026)
 - **Say a weak result kindly, and turn it toward the person.** "Not an outlier" or "0.6x their average, so it didn't
   stand out" reads as a verdict on what they liked. Say it didn't take off for that creator and the format can still work
   for them. "We need to politely tell them" (Comma, Nov 2026)
@@ -636,6 +674,12 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   id (`/support/#cancel`), and put "email us" and "ask for a feature or report a bug" above it. The
   support page and the public feedback board share one header with two tabs. "I have a feedback
   board ... really nice-looking support sections ... make it for this one as well." (Comma, Nov 2026)
+- **The app's guides are generated from the website's help pages, never written twice.** One build script turns the
+  site's help pages into the in-app guides, so the two can't disagree. Three rules ride on it. No price or trial length
+  in any doc (they change, and the store shows them: the same reason the board reads prices from one table), with the
+  build's check failing if one creeps in. A link inside a guide opens the named screen in the app, not a web page. And
+  a wrong fact is fixed on the website first, then the guides are rebuilt, never patched in the app alone.
+  (Comma, 20 Dec 2026)
 - **A board that was built is not a board that works.** Ship the backend with the page, then post,
   approve, vote and unvote from the real page, and delete the test rows; an undeployed board on a
   live site just says "Could not connect". (Comma, Nov 2026)
@@ -1100,6 +1144,14 @@ disagreed, the newer one is here and the condition is said. Best first within ea
 - **Words under a deciding button stay on one line at every phone width (320 to 430 pt).** A status that wraps when
   it changes ("Approved. Taking you back to …") pushes the buttons below it down: the jitter the owner sees. Shorten
   the words or reserve the line. (Comma, Dec 2026)
+- **When a page needs more height than the display has, draw the whole page a little smaller, in the one frame every
+  page shares.** "continue button is way up ... especially when [the foldable] is closed. When [it] is open ... there
+  is no continue button." A closed foldable is about 678 pt high against a phone's 844, so a page laid out for the
+  phone left Continue floating up the screen or off it. Fix it once, in the shared page frame, never screen by screen:
+  when the page's natural height is more than the display's, scale the page down so Continue keeps its place above the
+  home indicator, as it does on the phone. Open, a wide step becomes a two-page book (the title on the left page, the
+  content and Continue on the right), so nothing spans the fold. Check every screen by picture on the phone, the
+  foldable closed and open, and the tablet both ways. (Comma, 20 Dec 2026)
 - **What someone must know before deciding sits in the pinned footer, right above the button.** A "needs Pro" card
   below the fold under a pinned Allow is never read; one line above Allow is. (Comma, Dec 2026)
 - **When a code expires, its replacement takes the dead control's exact spot,** and the old QR fades so it can't be

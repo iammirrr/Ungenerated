@@ -37,6 +37,12 @@ of bug.
   picks up.
 - Rename by tapping the heading; delete by dropping on a delete zone at the bottom, always with Undo.
 - Never the system drag that lifts only a small grip preview.
+- **Only the held item moves per touch.** Nothing else may read its offset (a row number, a divider, a count): every
+  finger move would re-render the whole list and the drag would run at half speed. The others re-lay out only when it
+  takes a new slot, settles or lands. Prove it by counting the positions a scripted drag draws (95 in two seconds, not
+  44), not by feel.
+- **One haptic on lift, not two.** With Reduce Motion: no swell on lift, and the others ease into place instead of
+  springing.
 
 ## Taps during an animation
 

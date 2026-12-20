@@ -19,7 +19,10 @@
 6. **Numbers that count**: time flows, money rolls, both tabular.
 7. **Empty states** say what will appear and offer the one action that fills them.
 8. **Loading** keeps the layout (skeletons shaped like the content), never a centred spinner.
-9. **Settings** in plain groups; destructive actions last and red.
+9. **Settings** in plain groups, each link in one place only; destructive actions last and red. A grouping that
+   worked: Account; Preferences; the optional personal questions; Progress; Help and about (Help, Feedback board,
+   About); Your data (Export, Privacy, Delete). Privacy holds the short promises, the analytics switch and the policy;
+   About holds the version, terms, credits and licences.
 10. **The plan lives in Settings**, where people look: price, next charge, who bills it, a cheaper
    way to pay, then Manage in App Store (the platform's sheet, one tap) and Cancel as plain rows
    with their true consequence ([cancel-flow.md](cancel-flow.md)).
@@ -48,6 +51,11 @@
 - **A ring split by project is one continuous band.** The colours meet edge to edge with flat
   joins (butt caps, no gaps); only the start and the moving tip are round. Drawn in, it is one
   stroke that changes colour as it passes each project, not separate pills appearing with gaps.
+
+- **A settings top that shows the person, then their week.** Their name set big behind the app's character on a small
+  painted stage (a tap on it or on the pencil renames it), "since <month>", three counts each with a picture, a "This
+  week" strip. Help beneath it answers before it asks: one search, quick answers that open in place with "Did this
+  help? Yes / No", guides with pictures, "Write to us" last.
 
 ## The micro screens every app needs
 

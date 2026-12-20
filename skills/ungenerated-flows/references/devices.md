@@ -80,6 +80,8 @@ Pass the safe area in yourself (divided by `s`), and publish `s` and the margin 
 - **Writing is a book:** both pages are the same paper, the text runs down the left page and on
   to the right, and the next two pages come with a page turn. Tools stand in the outer margins and
   under the pages, never between them.
+- **A wide step is a book too:** the title on the left page, the content and Continue on the right, so nothing spans
+  the fold.
 - **The fold is barely drawn:** one faint 1 pt shade at most. A drawn groove reads as a line
   through every screen.
 - **Popups open over the real pages,** one dim over the whole display, on the page their subject
@@ -100,6 +102,10 @@ that is separating); use its bounds for the gap, and window size classes for the
 
 - **The cover screen is your shortest display.** Check every screen there first: a deciding
   button must never need a scroll, and words under it stay on one line at every width.
+- **A page that needs more height than the display is drawn smaller, as a whole, in the shared frame.** A closed
+  foldable is about 678 pt high against a phone's 844. Scale the page down just enough that Continue keeps its place
+  above the home indicator, instead of floating up or falling off. Do it once, in the one page frame every step uses,
+  never screen by screen; then check every screen by picture, closed and open.
 - **A footer pinned over a scrolling list needs a backing, or it belongs under the list.**
   `VStack { ScrollView { … }; footer }`, never a plain pinned link: one sat on top of "Restore
   purchases" on the short screen while the phone looked fine.

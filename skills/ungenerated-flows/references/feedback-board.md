@@ -28,6 +28,9 @@ page to run it. Cancel feedback goes to the same place but is never public.
 
 - The website: `/feedback` (public) and `/feedback/admin` (private), linked in every page's footer.
 - The app: Settings › Send feedback opens the board, or a form that posts to it.
+- In the app, the same board natively: top posts by votes; a tap votes and a second tap takes the vote back; an idea
+  or a bug can be posted without a name, and the person's own post sits on top until it has been read; loading, empty,
+  offline and failing states each say so in words and offer Try again.
 - The cancel flow's reason step writes the private entry ([cancel-flow.md](cancel-flow.md)).
 
 ## Events
@@ -41,3 +44,5 @@ page to run it. Cancel feedback goes to the same place but is never public.
 - Reading approved posts straight from a database table exposes the private columns by accident.
   Serve the public list from a function that returns only public fields.
 - Cancel reasons that land in analytics only are never read. Put them where the owner reads them.
+- Testing the in-app board against the live one posts rows and moves counts that real people see. Test on an in-memory
+  fixture, and keep the words out of analytics events (the kind and the outcome are enough).

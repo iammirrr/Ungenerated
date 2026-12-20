@@ -56,7 +56,9 @@ words are quoted where they say it best.
    who once handed builds over took them back while the screens were still changing, and a build
    of screens still moving wastes their test. Proof: `ungenerated-review` › lessons
    (references/lessons.md), Builds. This replaces "builds are your call". Other routine work they
-   already approved still needs no permission.
+   already approved still needs no permission. Late in a release this changes: once the owner says the board is done,
+   changes go straight into the native app and a test build they check on the phone; only store visuals still go on a
+   board first (lessons › Working with the owner).
 4. **Plan when asked, or when features move around.** Write the plan in their words, get the yes,
    then build. When they say "talk", talk and ask questions; don't build.
 5. **Foundation first, one thing at a time.** Finish it before the next.

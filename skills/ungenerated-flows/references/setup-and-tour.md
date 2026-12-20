@@ -50,7 +50,11 @@ none run work admin there. Split setup in two:
   pre-pick from anything they already answered.
 - **The widget ask:** in the personal setup, the widgets at real size on a home-screen ground, the
   three steps to add one, Done and Later. iOS can't add a widget for the person, so never pretend
-  to. (No system alert follows, so Later is fine here.)
+  to. (No system alert follows, so Later is fine here.) What the platform does allow, from install: App Shortcuts need
+  no adding (Siri, Spotlight, the Action button), so show them already on; when the person comes back from adding the
+  widget, detect it (`WidgetCenter.currentConfigurations()`), tick the step and move on; and offer a Control Center
+  control and Lock Screen sizes too. Apple's `ShortcutsLink` button truncates its label in a narrow row: use it only
+  with a full-width row of its own (see [lessons.md](lessons.md)).
 - **Containerless.** Don't wrap setup content in cards. Switches are plain rows; real surfaces
   (a notification, a widget) stand on the ground by themselves, drawn as the platform draws them.
 - **The project screen is the form, cleanly:** name, colour, client, then billing as one control

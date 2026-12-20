@@ -35,6 +35,10 @@
    visibly reshape the app (how much they read sizes the story, their language turns on
    translations, their reading time sets reminders); everything else gets a sensible default and
    lives in Settings. Ten questions became three.
+   If the funnel still shows nobody converting, go further: keep only what the product uses, and move the personal
+   ones (age, followers, platforms) into Settings as optional rows plus one card after sign-up that asks once, never a
+   required screen: "if people want to give their data, we are happy to take it. But if they are not, then who are we
+   to question them." Keep the answers stored and give every reader a fallback (see lessons).
 
 ## Ask it plainly
 

@@ -74,7 +74,8 @@ and counts, never the person's own words.
 - Never a variation as another card, row or tab of the board: a screen's versions, states and
   edge cases are tabs on its one card; an idea is one card; set-aside features go to Later; anything
   settings-like is a row under Settings (design-board.md › the levels).
-- Never write native code for a screen that isn't approved on the board, and never ship the test
+- Never write native code for a screen that isn't approved on the board (until the owner says the board is done: then
+  changes go straight into the app and a test build, store visuals aside), and never ship the test
   bar in a build anyone else uses.
 - Never leave a cut screen in the code, or a board note unapplied in the app.
 - Never call a screen done on the phone alone: a tablet or a foldable that shows phone-sized parts

@@ -29,7 +29,7 @@ Every numbered item: ❌ over budget, ⚠️ suspected, ✅ within budget, N/A. 
 7. Key animations (the ones the owner approved) hold the device's frame rate, including on the oldest device and with Reduce Motion off.
 8. ★ Typing and dictation into text fields never lag (no work per keystroke on the main thread; no whole-document re-render per character).
 9. Real-time features (audio following, a teleprompter, live transcription, playback, scrubbing) never stall or go deaf under load; measure updates per second.
-10. Drags start instantly and follow the finger 1:1 (no gesture recogniser conflicts or layout on every move).
+10. Drags start instantly and follow the finger 1:1 (no gesture recogniser conflicts or layout on every move; in a reorder only the held row changes per touch, proved by counting the positions a scripted drag draws).
 
 ## Main-thread work
 

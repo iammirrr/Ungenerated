@@ -84,7 +84,9 @@ tracker; Pip; CutRoom, a video editor). Each one transfers to any app. Best firs
 - **Make a tester build only when the owner asks for one; until then each round ends in the
   simulator, and you say when his phone is behind.** He handed builds to the agent, then took them
   back while the screens were still changing; the latest word wins, and it replaces "builds are
-  your call": "we do not want to make build right now" (Comma, Oct–Nov 2026)
+  your call": "we do not want to make build right now" (Comma, Oct–Nov 2026).
+  Late in a release the owner asked for builds instead of board rounds; see ungenerated-foundation › lessons, Working
+  with the owner (Dec 2026).
 - **Before a build goes to the owner's phone, check the backend end to end and report what works,
   what doesn't and what only he can do.** Sign-in, data and its access rules, functions, sync,
   content delivery, payments, queues, push and analytics each get a line; a build on a

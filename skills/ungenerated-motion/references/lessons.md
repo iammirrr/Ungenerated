@@ -139,6 +139,14 @@ are examples only.
 - **Save a reorder only after the lifted item has settled, with animation off; while it is up, the
   list scrolls only at its edges and only the way the finger is going.** Saved while things still
   move, the list jumps on drop, one of the things the owner ruled out. (Comma, Nov 2026)
+- **While a row is held, only that row moves with each touch; the others re-lay out only when it takes a new slot.**
+  "dragging and dropping is really slow ... it looks beautiful, but ... dragging feels very quirky and weird." The
+  reorder looked right and ran at about half speed: every finger move re-rendered every row, because each row's margin
+  number read the dragged row's offset. Now the held row alone follows the touch (its offset is read by that row and
+  nothing else); the others, and anything that reads their place (the numbers), change only when it takes a new slot,
+  settles or lands. One haptic on lift, not two. With Reduce Motion on: no swell on lift, and the others ease into
+  their places instead of springing. Find it by counting the positions a scripted drag draws, never by feel: 95 in two
+  seconds after the fix, 44 before. (Comma, 20 Dec 2026)
 - **A drop target's hit area is its visible shape and the edge below it, and never overlaps the band
   that auto-scrolls the list.** A padded delete zone swallowed drops meant for the last rows and
   covered the edge-scroll band; a debug-only position log caught it before it shipped.

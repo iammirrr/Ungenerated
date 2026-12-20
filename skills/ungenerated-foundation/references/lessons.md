@@ -446,7 +446,8 @@ exact looks are examples only; the rule is what transfers.
 - **Help pages are read out of the code, not remembered.** A help centre written from what the app is believed to do
   drifts at once. Read every label, default and limit from the code, keep the pages as data, and generate them; rerun
   when the app changes. Comparisons with other apps cite each maker's own page for every fact and say where the
-  other app is better; what can't be confirmed is left out. (Pip, Dec 2026)
+  other app is better; what can't be confirmed is left out. The app's own guides come from the same pages
+  (ungenerated-flows › lessons, the guides generated from the website's help pages). (Pip, Dec 2026)
 - **A waitlist isn't done until a row lands.** A form that "submits" proves nothing: post from the real page on the
   live host, read the row back from the database, then delete every test row. New tables may not be granted to the
   server's role by default; grant only insert (and select where an upsert needs it), keep the public roles out.
@@ -539,6 +540,13 @@ exact looks are examples only; the rule is what transfers.
 - **Keep building while he reviews.** New notes on the board arrive while the app is being built: the board round and the
   build run side by side, and a screen whose design just changed is ported again afterwards, said plainly. (Pip, 27 Nov
   2026)
+- **When the app is nearly done, stop the board rounds: change the native app and put up a build.** "I want not the
+  board, I want them to be like actual in the app ... put an update so I can check the screen directly ... we are
+  pretty much done with the board." Late in a release, each change goes straight into the native code and into a test
+  build the owner opens on a phone, not onto the board first. Store visuals are the exception: screenshots, trailer and
+  banners still go on a board first and wait for a yes before anything is rendered or uploaded. This narrows "never
+  write native code for a screen that isn't approved on the board" and "no build until the owner asks": both hold
+  until the owner says the board is done, and then their word replaces them. (Comma, 20 Dec 2026)
 - **A plan line the owner can't follow has failed.** Say what changes for a person, with an example, never server words
   (logs, bot checks, sync, versions). Two technical lines came back "didn't get it" and "I don't understand". (Comma, Nov 2026)
 - **Every limit gets its scale answer.** When a number comes up (a cap, a quota, a plan), say what happens at ten times
