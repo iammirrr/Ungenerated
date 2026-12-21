@@ -1116,6 +1116,12 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   because the reel is the answer. Opening on "write it yourself, or from a reel?" read as the app not listening, even
   though the owner had asked for that order two weeks earlier: the newest word wins. One piece of source can hold many
   versions of their script, and writing it another way adds a version, never replaces one. (Comma, Dec 2026)
+- **A template picked after the general questions gets its own short round.** When the person answers the app's
+  questions first and picks a format or template second, the general answers rarely hold what that format is built
+  from (a list needs every item, a challenge its rule, a before and after its before). Ask 1 to 3 questions for what
+  the picked format still needs, never what they already said, with example answers from their own idea, and a "Write
+  it now" that skips them. Writing straight from the general answers read as "random questions" and gave thin drafts.
+  Measure the round before it ships: follows the format 72% to 98%, generic questions 48% to 3%. (Comma, Dec 2026)
 - **A step that must happen on another device gets one hand-over, not a scatter.** When connecting needs a computer
   (an assistant whose phone app can't add it yet), keep the same screen and parts as the device that works, say where in
   the path ("On your computer › Add › Allow"), and put the hand-over in one place: a sheet with a short address to type
