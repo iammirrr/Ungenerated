@@ -88,3 +88,9 @@ paywall. Nowhere else.
 - The trigger moved twice. "No discount trick on close" (Flamely, Oct 2026), then one real offer
   after close (Comma, Nov 2026), then, once Apple's rejection of the close trigger was found (R46),
   only after a cancelled purchase sheet, once, and not in a first submission (Nov 2026).
+- Introductory eligibility is one offer per subscription group, so anyone who had the free trial on any plan can't get
+  an offer built as a sibling product's introductory price. The app skips the offer for them, so a tester who has
+  trialled never sees it: test it with a fresh sandbox account (`ungenerated-audit-payments` › lessons).
+- One owner with a free tier asked for the offer on the paywall's close anyway, on the way to the free tier, and it went
+  to review in a first version (paywall.md, When the app has a free tier; flows lessons, Pip, Dec 2026). The rules above
+  stand until that result is known.

@@ -123,3 +123,23 @@ Lessons from preparing Comma (iOS), Flamely (Mac/Windows/iOS), Pip (iOS) and Cut
   say otherwise; Apple then approves the wrong one, with old paywall words. Check `appStoreVersions?include=build`
   before Submit and again before Release. If an approved version holds the wrong build, either release it and ship a fix
   update at once, or remove it from review, attach the right build and start review over. (Comma, Nov 2026)
+- **Submit a first subscription with the version through a review submission, not the subscription endpoint.** `POST
+  /v1/subscriptionSubmissions` is deprecated and refuses a first subscription with
+  `FIRST_SUBSCRIPTION_MUST_BE_SUBMITTED_ON_VERSION`, even while a draft holds the version. What worked: create a
+  `reviewSubmission` and add the `appStoreVersion` as a `reviewSubmissionItem`; add the subscription group's version
+  (`GET /v1/subscriptionGroups/{id}/versions`, relationship `subscriptionGroupVersion`) and each subscription's version
+  (`GET /v1/subscriptions/{id}/versions`, relationship `subscriptionVersion`) as more items; then `PATCH` the
+  submission with `submitted: true`. The version's release type was "after approval"; set it to manual first (lesson
+  33). (Pip, 23 Dec 2026)
+- **A fresh start before review goes through the app's own delete path, on the owner's word.** Each test account was
+  deleted through the app's own delete-account endpoint, with a session made by the auth service's admin API, so its
+  Sign in with Apple token was revoked and its files deleted as for any person; deleting rows in the database skips
+  both. Then the payment provider's customers and the backups went; the waitlist stayed. Every count was read back as 0
+  afterwards. A server wipe can't touch a tester's Apple Account (payments audit lessons). (Pip, 22–23 Dec 2026)
+- **Each subscription's own review notes go stale with every price change.** After prices and trials changed, the
+  subscriptions' notes still gave the old yearly price and a monthly plan "with no trial". Rewrite them with every
+  pricing change, or leave prices out of them. (Pip, 20 Dec 2026)
+- **Read App Store Connect before saying what's attached.** A note that the review video "stays the same" was wrong: the
+  version had no review attachment and no app preview at all. The recording was then made on the simulator during UI
+  test runs (`simctl io recordVideo`), shrunk to about 740 x 1600 at 1.5 Mbps (the system's export presets stayed over
+  300 MB), with the Home Screen cut out. (Pip, 21–22 Dec 2026)

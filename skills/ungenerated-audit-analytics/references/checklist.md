@@ -31,7 +31,7 @@ Then read the wrapper if the app has one (a `Telemetry` or `track` helper): the 
 3. ★ Every event in the code arrives from the current build (dead ones are listed with their file:line).
 4. Every event that arrives is in the code or explained (old build, autocapture, web, server); unknown ones are listed.
 5. Property names and types match between code and tool (no `plan` as a string in one place and an object in another).
-6. Test builds, the simulator, staff and the owner's account are separable from real users (an environment property, a test-user flag, or an internal-users filter) and production dashboards exclude them.
+6. Test builds, the simulator, staff and the owner's account are separable from real users (an environment property, a test-user flag, or an internal-users filter) and production dashboards exclude them. The property is on every event from the first test build, before any async check answers: with person profiles off, nothing can be deleted afterwards (lessons 37).
 
 ## 3. Outcomes, not taps
 

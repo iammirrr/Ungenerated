@@ -17,7 +17,8 @@
    options, not a slider that pretends to measure.
 6. **Group long option lists by kind**, each with real icons: Social, Messages, Video, Meetings.
 7. **No typing** unless the answer is a name. No login before value.
-8. A thin progress bar at the top, a back chevron. Nothing else in the top bar.
+8. A thin progress bar at the top, a back chevron. Nothing else in the top bar. If the app has a character, it can be
+   the progress instead: small on the first question, a step bigger with each answer (Pip, Dec 2026; lessons).
 9. **Ask the team size even before team features exist** ("How big is your team?": just me, 2–10,
    11–50, 50+), and say why in the hint ("Teams are on their way. This helps us build them.").
    It shapes the roadmap and pre-fills the workspace later.

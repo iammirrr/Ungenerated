@@ -195,3 +195,15 @@ Lessons from the code of Comma (SwiftUI app and a web design board), Flamely (Ma
 **81. When other sessions share the repo and the machine, stage by exact path, give each helper its own build folder, and validate from one frozen copy of all sources.** Adding everything sweeps another session's half-finished work into your commit; a helper told to use "your scratch dir" built into the main session's folder and both builds failed with "database is locked"; a candidate copied without the new file its two editors shared couldn't compile. Comma, Oct–Nov 2026.
 
 **82. A sync that re-sends every row and lets the last writer win erases work silently.** The phone upserted all its scripts, whole rows, two seconds after any tap, so a version an assistant had added on the server vanished at the next tap, and a second phone's edits lost to the first. Send only changed rows with the revision they started from, let the server refuse a stale write, and never send a field another writer appends to unless you changed it. Comma, Nov 2026.
+
+## Accounts, archives and test state (Pip, Dec 2026)
+
+**83. Bind the phone's whole store to an account, not only its queue.** This extends 43. Sign-out kept every book and word on the phone, and the next sign-in reset the sync marks for the new person and pushed everything it held, so a second account received the first one's shelf. Now sign-out sends the queue (offline, it refuses and signs nothing out), then deletes the store; a sign-in deletes any other account's rows before the first sync; rows made before any sign-in go to the first account. The test: account A, sign out, account B starts empty, back to A and everything returns. Pip, 23 Dec 2026.
+
+**84. Release-only code paths need a real archive to catch.** The tests and every Debug build compiled while the Release-only version of a type lacked two cases its Debug version had, and the first archive on upload night failed. Build a Release archive as part of the checks, before the night it's needed. Pip, 22 Dec 2026.
+
+**85. A UI test that counts "today" passes alone and fails in a full run.** Two tests of a daily free limit failed only after other tests had used up the day's lookups, and passed when run alone. Reset the day's counters in each test's setup. Pip, 23 Dec 2026.
+
+**86. A launch argument outranks what the app writes.** iOS reads `-key value` launch arguments into UserDefaults' argument domain, which is searched before the app's own, so a UI test that passed one of the app's stored keys made the app ask again: its own write was shadowed. Pass a test switch the app applies once to its own storage instead. Pip, 21 Dec 2026.
+
+**87. The simulator can stop reporting the device's orientation until it's rebooted.** A sideways test failed twice with the orientation reading 0 (unknown), then passed after the simulator was rebooted. Reboot it before calling a rotation bug. Pip, 21–22 Dec 2026.

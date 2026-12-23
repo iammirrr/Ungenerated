@@ -370,6 +370,11 @@ screenshot and trailer lessons is in `references/screenshots-lessons.md` and `re
   on every picture; structured data that parses, with dates, author and image on articles; FAQ questions that appear on
   the page; breadcrumbs; no broken links; the sitemap exactly the indexable pages; llms.txt naming every live page.
   "DO ADUIT ... MAKE EVERYTHON AEO OPTIMZIED COMPETLELY" (Comma, Dec 2026)
+- **A page isn't published until Google has it.** A weekly report found most of one site's sitemap unknown to Google
+  (5 of 69 pages indexed): "If it's not indexed, then nobody's seeing the articles to begin with." A page is done when
+  it is in the sitemap, linked from another page, free of `noindex`, self-canonical, and its status has been read in
+  Search Console's URL inspection after publishing. Google's Indexing API is only for job postings and livestreams,
+  never for articles. (Comma, Flamely and Pip, 22 Dec 2026)
 - **A page about a feature the store version doesn't have stays off the live site.** Not a draft with a chip, not in
   the hub, the footer, the sitemap or llms.txt; sentences on other pages that point to it are dropped by the build while
   it waits and come back by themselves when its "ships" mark is deleted. Nothing on the site may promise what the

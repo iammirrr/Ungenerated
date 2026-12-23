@@ -209,6 +209,8 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   topic with blanks for what only they know ("The bug that ate my [how long], and the one line that fixed it"); one tap
   puts a starter in the box and lights the next step, and a tap on a blank selects it so typing replaces it. An empty box
   with an "example" button was where people left. (Comma, Nov 2026)
+- **When the character is the progress, it grows with each answer.** It starts smaller on the first question and takes
+  a step up with every answer, so the questions visibly build something. (Pip, 21 Dec 2026)
 
 ## Opening, story and plan
 
@@ -232,6 +234,9 @@ disagreed, the newer one is here and the condition is said. Best first within ea
 - **When a question moves later, the story's default never claims they said it.** Moving a question
   into setup left the story on a default value; the copy says what that amount comes to, never "you
   told us". (Comma, Oct 2026)
+- **The opening's last screen has two ways on: the button, and "I already have an account".** A line under the button
+  and a "Skip ahead and try it" link were cut: "they can't try it until they go through a little bit of onboarding". The
+  step from the opening into the first question is one smooth move. (Pip, 21 Dec 2026)
 
 ## Writing with AI
 
@@ -284,6 +289,25 @@ disagreed, the newer one is here and the condition is said. Best first within ea
   stops them mid-idea to ask. Put the disclosure line under every AI button ("Written by Claude (Anthropic) · Privacy")
   and let the tap be the yes, the way the approved onboarding does; never reset it on sign-out. "It shouldn't ask that
   ... You can add a little disclaimer at the bottom" (Comma, Nov 2026)
+- **Words belong to the account: sign-out sends first, then the phone forgets, and a sign-in never takes in another
+  account's data.** The owner signed out, signed in with a different account and found the last account's book and
+  words there: "these words are supposed to be attached to a ... account ... we cannot upload an app like this". Sign-out
+  had kept the shelf on the phone, and the next sign-in pushed everything it found into whoever signed in. Now sign-out
+  first sends what is waiting to the account. Offline, it refuses in one line ("Connect to the internet first, so your
+  newest words reach your account before this iPhone forgets them.") and nothing is signed out. Then the phone deletes
+  everything and goes back to the first screen. Before any sync, a phone that still holds another account's rows deletes
+  them and never merges them, so phones that ran an older build are safe too. What was made before any sign-in (the
+  onboarding's try-it) goes to the first account that signs in. Test it: account A, sign out, account B starts empty,
+  then back to A and everything returns. (Pip, 23 Dec 2026)
+- **A sign-in that finds no account is a new person, wherever it started.** "I already have an account" with an Apple or
+  Google login that has no account behind it (never made, or just deleted) went straight into an empty app. It goes
+  through the onboarding, like any new person. (Pip, 21 Dec 2026)
+- **When a step exists only to use the camera, arriving there is the moment to ask.** The try-it's cover photo step
+  showed only a field to type the book's name, and the camera had to be found with a tap: "it should ask me for the
+  permission of the camera ... otherwise it was just asking for the name". Now the system's alert comes by itself as the
+  step arrives, or the camera opens at once if it's already allowed; typing the name shows only when there is no camera
+  to use. "Nothing asks on arrival" still holds where a step offers several ways, each asking for its own. (Pip, 22 Dec
+  2026)
 
 ## Paywall and the offer
 
@@ -321,6 +345,22 @@ disagreed, the newer one is here and the condition is said. Best first within ea
 - **No price or trial length is written into a design.** The board reads every price from one table and the app reads
   the store, so the owner can change prices and trials without a redesign: "I'm also going to tweak pricing and
   trials". (Comma, Dec 2026)
+- **With a free tier, the paywall's close leads through one offer to the free tier.** The owner, on a build where the
+  free tier was a link on the paywall: "There should be a really nice white colored top left back button ... We will
+  show them first offer, and even if they don't accept that offer ... then we are gonna just tell them, oh, this is the
+  free stuff." The order: the paywall's X, the one-time offer, the offer's own X, a page for the free tier (what it
+  includes, what the paid plan adds, "Continue with Pip Free"), then a small welcome card that says they're on the free
+  plan. The offer is its own product with a pay-up-front first year and a real hour ([one-time-offer.md](one-time-offer.md)).
+  Anyone who already had the free trial can't get it (one introductory offer per subscription group) and goes straight
+  to the free page. Nothing on the paywall links the free tier, and its legal links sit at the very foot: "more
+  breathable, so privacy policy at the bottom ... like really bottom". This is the trigger Apple rejected under 5.6 (R46:
+  a soft paywall whose close opens a one-time offer). Pip sent it in its first version on the owner's word on 23 Dec
+  2026 and the result isn't in yet; until it is, the rules in one-time-offer.md stand. (Pip, 22 Dec 2026)
+- **A free tier's limit shows itself the moment it's hit.** A free account could keep adding words past the limit and
+  got only "you have used five free words" with no meaning shown: "pretty obnoxiously weird. I think that is the point
+  where it should show, like a pop-up". Now the next one opens the upgrade sheet at once and can't be kept, and every
+  lock in the app opens that same sheet, listing what the plan adds. The owner's other free-tier calls: one review a
+  day, widgets stay free, the year in review is paid, decorating is paid and moving things is free. (Pip, 22 Dec 2026)
 
 ## Cancel, deletion, feedback
 
@@ -440,6 +480,14 @@ disagreed, the newer one is here and the condition is said. Best first within ea
 - **A gift shows two people.** On the gift ticket he asked for the app icon to go and the mascot to come with a buddy
   "with like hat or something in different colour": the giver and the friend. A gift is small and two-sided: a free week
   (never a month), and the giver gets one too. (Pip, 27 Nov 2026)
+- **A friend card is an invite, not a gift code.** Apple's offer-code sheet opened on a code page instead of the app
+  ("it's supposed to give a link to the app ... it kind of opens up the redeem code element, which doesn't make sense"),
+  and a "Redeem a gift code" row in Settings wasn't understood, so it went. The owner also ruled out free time ("we do
+  not want to give them free stuff") and kept the paywall for everyone ("showing paywall is a must ... it's basically an
+  invite link"). The card promises the free week every new account gets, links the store page, needs no codes, server or
+  limits, is counted when shared, and shares as a picture as well as a link (a link alone reached a chat app with no
+  picture). It is true only for a friend new to the app, and only while new accounts get that trial. This narrows the
+  two-sided gift above. (Pip, 21–22 Dec 2026)
 - **No shadow behind words or small objects, and no shadow that moves.** "No shadow on these words"; then of tilting
   cards, "shadows are jitter here from the cards ... do deep audit and fix that". An object may have one soft contact
   shadow as a separate, still, pre-blurred layer that only transforms; never animate box-shadow or filter, and never put
@@ -654,6 +702,22 @@ disagreed, the newer one is here and the condition is said. Best first within ea
 - **When a breakdown of a video names its song, link to the song, never host it.** Identify it from the audio
   (Shazam-style), show title and artist with a link to it on YouTube, and show nothing when no match is found. A copy
   of the music on your own servers is the biggest copyright risk in the whole system. (Comma, Dec 2026)
+- **A lookup shows what was tapped, and says how it relates to the entry.** Tapping "thought" opened the card for
+  "think": "it's supposed to show, like, oh, this is the second verb of that". The card keeps the form as printed and
+  names it ("thought", then "verb · past tense of think"); it never swaps in the base word silently. (Pip, 22 Dec 2026)
+- **A camera that reads marks nothing until a tap.** Words lit up while the reader aimed, and after a photo every word
+  had a box: "I can't even see what I'm trying to see"; a round later, "it's highlighting words when I'm pointing toward
+  it ... It should not highlight regardless ... it gets really confusing to take a line". Now aiming lights nothing, a
+  tap catches the word under the finger, and the page after a photo stays plain. From the same rounds: the camera
+  starts at 1x and zooms only on a pinch, never by itself ("I did not like the ... two X zoom"), and a frozen page says
+  what to do next ("Paused · tap a word"), because a bare Pause was "a really nice effect ... just not very
+  intuitive". (Pip, 21–22 Dec 2026)
+- **Where the app's own data has no answer, the AI's answer comes by itself.** A word the dictionary lacked showed a dead
+  "no entry" card, and the owner had asked for the fix again and again: "I asked this like 80 times now". Now the AI's
+  entry fills in automatically everywhere a word opens, the onboarding's try-it included. Only the one-time AI
+  permission stands between; after a no, the card shows a plain Ask button. The AI's actions on a word are rows to tap
+  (use it in sentences, what it could mean in this context), none repeats what the card already says, and they are on
+  every page that shows the word. The free tier has no AI, missing entries included. (Pip, 20–21 Dec 2026)
 
 ## Porting to native
 

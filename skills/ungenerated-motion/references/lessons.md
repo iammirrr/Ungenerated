@@ -122,6 +122,12 @@ are examples only.
   Now the rest plays in about 0.24 s in its order (no haptics while it races), then the next screen
   starts; taps meanwhile are ignored; a debug assert checks each screen starts with the last one's
   layers gone, and a tap-storm test runs it. (Comma, Nov 2026)
+- **A tap hurries only the beat that is playing, and never past twice the speed.** A tap ran the screen at 1.5x and a
+  second at 6x, and the hurry carried into the beats after it: "should not be that fast ... every sequence is getting
+  faster. Like, only that sequence is supposed to get faster ... I can't even read anything". Now a tap takes the
+  playing beat to 1.5x and a second tap to 2x at most, and the next beat starts at its own pace. On onboarding screens
+  that teach, Continue appears only once the screen's sequence has played, hurried or not; there this replaces
+  "Continue appears at once". (Pip, 21 Dec 2026)
 - **Build hold-to-lift as a short long press (about 0.3 s, 8 pt of slack) sequenced before the drag
   and attached to the whole item as a simultaneous gesture.** Then a swipe still scrolls and only a
   hold lifts; switch it off on the line being typed, heard or rewritten, where a hold already means

@@ -48,7 +48,7 @@ cloc . --exclude-dir=node_modules,Pods,build,.build,DerivedData   # size by lang
 ## 5. Risky logic with no test
 
 16. ★ Money and entitlements: purchase result handling, entitlement decisions, trial eligibility, offers, webhook handlers.
-17. Auth and account: sign-in, sign-out, token refresh, account deletion (refuses when signed out before clearing anything).
+17. Auth and account: sign-in, sign-out, token refresh, account deletion (refuses when signed out before clearing anything), and a second account on the same phone (account A, sign out, account B starts empty, back to A and everything returns).
 18. ★ The person's words: text input, dictation (a pause, a restart or a second tap only ever adds, never replaces), drafts, autosave, undo, every version kept.
 19. Sync and merge: conflicts, offline queues, two writers on the same data (locks or revision checks), one source of truth and one undo history per document.
 20. Time and dates: midnight, time zones, daylight saving, week resets in the person's own time, anything clipped to a day.
@@ -73,7 +73,7 @@ cloc . --exclude-dir=node_modules,Pods,build,.build,DerivedData   # size by lang
 
 ## 8. Release hygiene
 
-27. ★ Debug UI, test bars, free passes, fixture data and test keys are compiled out of Release (check `#if DEBUG`, build configurations, and `strings` on the archive).
+27. ★ Debug UI, test bars, free passes, fixture data and test keys are compiled out of Release (check `#if DEBUG`, build configurations, and `strings` on the archive), and the release-only branches compile: a Release archive is built before upload day, not only Debug builds.
 28. ★ Each release is frozen on its own branch or tag, includes every parallel agent's merged work, and its signed archive has the entitlements the app and every extension need (sign-in, push, app groups). Optional backend features stay off in release until verified on a real device.
 
 Coverage line for the report: "Code: 28 of 28 checked; N screens, M dead; tools run: …".

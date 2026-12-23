@@ -177,3 +177,18 @@ fallback string. (Comma, Nov 2026)
 - **Tap tests that read the store's sandbox pin the plan they expect.** A shared simulator can hold a test plan bought
   by an earlier run or another session, so a test of the free-days wording read a paid plan and failed. Fake the plan's
   state with a Debug-only launch switch (trial, active, cancelled) in every test that depends on it. (Comma, Nov 2026)
+- **A one-time offer built on a sibling product reaches only people who never had an introductory offer in the group.**
+  Eligibility is one introductory offer per subscription group (apple-subscriptions.md), so anyone who already took the
+  free trial on any plan can't get the offer's pay-up-front price. The app checks and skips straight to what comes
+  after the offer (here, the free tier), so a tester who has trialled never sees it. Test the offer with a fresh sandbox
+  account. (Pip, 22 Dec 2026)
+- **Switch a product off in the app; don't delete it in the store.** Told to remove the one-time offer, its product was
+  deleted in App Store Connect, and three days later the owner asked for the offer back. A deleted product's id can
+  never be used again (app-review lessons 28), so it came back as a new product with a new id, a new review screenshot,
+  new review notes and a new offering in the billing service. Keep the product and hide it behind a switch until the
+  owner is sure. (Pip, 19–22 Dec 2026)
+- **Wiping the server doesn't wipe a tester's Apple Account.** After the test accounts were deleted, the owner signed in
+  fresh and met no paywall ("how do I ... test it now"): their Apple Account still held a test plan bought in TestFlight
+  the day before, which renews daily there, so the new account was rightly treated as paid until it lapsed. When a tester says the
+  paywall is gone, check that Apple Account's sandbox subscription first; for a clean first run today, use a fresh
+  sandbox account. (Pip, 22 Dec 2026)

@@ -101,6 +101,10 @@ tracker; Pip; CutRoom, a video editor). Each one transfers to any app. Best firs
   prompter went out early on its own (paste any text, record a real take, save it to Photos), so
   it met a real phone and a real voice before the rest was ready: "That is all I need ... put the
   test flight right now" (Comma, Oct 2026)
+- **Every change ships with its help text, in the same commit.** After using the in-app Help: "Make sure it's updated.
+  The documentation should be updated all the time." Help is where people learn the app's gestures, so a stale page
+  teaches the wrong thing. Edit the help source with the change and regenerate the in-app pages (and the board's copy);
+  every helper's brief says so. (Pip, 20 Dec 2026)
 
 ## The slop gate
 
@@ -186,6 +190,9 @@ tracker; Pip; CutRoom, a video editor). Each one transfers to any app. Best firs
 - **Before acting on the owner's verdict, check which build and which data it came from.** He
   judged AI scripts by output from before the fix ("the scripts arent good it needs 1:1"), and was
   once asked to pick a screen that wasn't on his phone yet. (Comma, Oct 2026)
+  A tester can't tell you either: TestFlight's install counts lag, and a note that a new build had no close button most
+  likely came from a phone still on the build before. When a tester says a change is missing, first find which build
+  their phone runs (the build number TestFlight shows, or the app's About). (Pip, 23 Dec 2026)
 
 ## Running rounds
 
@@ -215,6 +222,10 @@ tracker; Pip; CutRoom, a video editor). Each one transfers to any app. Best firs
   them piled up, the load average passed 190, helpers stalled and an hour was lost while the owner waited. The script
   kills its browser on exit, on every stop signal and at its own time limit; a helper ends with the count of headless
   browsers at zero; and when a machine slows, the process list is read before anything is blamed. (Pip, 27 Nov 2026)
+- **A script you'll need again lives in the repo, never in a scratch folder.** The scripts that attach a build and send
+  its review notes were lost when the Mac rebooted, and the test-account wipe written by a morning session sat in that
+  session's scratch folder, out of reach the same night. Anything run more than once (attach a build, send notes, wipe
+  test accounts) is saved in the project with how to run it. (Pip, 20–22 Dec 2026)
 - **Resume a stalled helper, don't restart it.** A helper that stops mid-task keeps its context when it is messaged again;
   a fresh one repeats an hour of reading. Tell it what happened, to check what was left half-done, and to carry on. (Pip,
   27 Nov 2026)

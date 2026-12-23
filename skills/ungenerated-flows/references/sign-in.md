@@ -44,6 +44,14 @@ entry in that folder's `rejections.md`, a row is its `checklist.md`.
   screen quietly. A real failure gets one line and a retry.
 - **Signing out** logs the payment SDK out too and clears this account's local data. It deletes
   nothing on the server ([account-deletion.md](account-deletion.md) does that).
+- **Sign-out sends what is waiting first.** Offline, it refuses in one line ("Connect to the internet first, so your
+  newest words reach your account before this phone forgets them.") and nothing is signed out. Then the phone forgets
+  everything and opens on the first screen.
+- **A sign-in never takes in another account's data.** Before the first sync, the phone deletes any rows that belong to
+  another account and never merges them. What was made before any sign-in (the onboarding's try-it) goes to the first
+  account that signs in.
+- **A sign-in that finds no account is a new person,** from "I already have an account" too: they go through the
+  onboarding, never into an empty app.
 
 ## Where it lives
 
@@ -76,3 +84,6 @@ merge into them. Never identify by name or email.
 - The first version of this page sent returning people straight to the app, which let a
   non-paying account past a hard paywall.
 - Two tick boxes held Continue until both were ticked; one line under the button replaced them.
+- Sign-out kept the shelf on the phone, and the next sign-in, even with another account, pushed it into that account.
+  The owner found it on a real phone. The test: account A, sign out, account B starts empty, back to A and all of it
+  returns (Pip, Dec 2026).

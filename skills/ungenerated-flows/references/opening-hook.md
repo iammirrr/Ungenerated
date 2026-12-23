@@ -34,6 +34,8 @@ whole flow.
 - **One heading and at most one short line per beat.** No paragraphs, no small print.
 - **No Continue until the end.** The film plays itself, beat to beat; the hands-on moment and the
   last button are the only taps it asks for. In the native app it plays exactly the same.
+- **The last screen's foot holds the button and "I already have an account", nothing else.** No line under the button
+  and no link that skips ahead to a demo, which needs a little of the onboarding first (Pip, Dec 2026; lessons).
 - **Devices are never cut off**; cameras move them whole (`ungenerated-foundation` › real-icons-and-devices (references/real-icons-and-devices.md)).
 - **The ground does not change colour between beats** unless the change is the story (grey → colour).
 - Show the features that carry the promise; the rest wait for the story or the app.

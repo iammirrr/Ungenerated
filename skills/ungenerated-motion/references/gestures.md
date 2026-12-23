@@ -48,6 +48,8 @@ of bug.
 
 - **A tap never skips.** It hurries what is playing (the rest at about twice the speed) and Continue
   appears at once. A second tap moves on. "A tap means hurry up, not skip what I haven't seen."
+- **The hurry stays local and gentle.** It speeds only the beat playing (1.5x, then 2x at most); the next beat plays at
+  its own pace. On screens that teach, Continue waits until the sequence has played (lessons, Pip, Dec 2026).
 - **Story and opening beats play themselves.** At most one meaningful tap mid-story and one final call
   to action. If the person waits after a beat has played, it may move on by itself after 2–3 s, so
   nobody feels trapped.

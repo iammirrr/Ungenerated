@@ -65,6 +65,9 @@ It must be **unmistakable**:
   permission isn't needed to build the plan (a camera for filming, the microphone), ask at the
   moment of use (Comma, Oct 2026). Often no screen is needed at all: the system alert with a
   specific purpose string, at that moment.
+- **A step that exists to use the camera asks on arrival.** The alert comes by itself as the step appears (or the
+  camera opens, if already allowed); a typed fallback shows only when there is no camera to use. A step that offers
+  several ways asks for each way's permission when that way is picked (Pip, Dec 2026; lessons).
 - **At most one screen before a system alert, with one button.** One line of why and a single
   "Continue" (or "Next") that opens the system alert. No "Not now", "Skip", "Maybe later" or close.
   HIG: "Include only one button and make it clear that it opens the system alert"; "don't provide

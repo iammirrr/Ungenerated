@@ -77,6 +77,15 @@ entry in that folder's `rejections.md`, a row is its `checklist.md` (the purchas
   requires to have such a business model" (R47; R10; row 85). The guidelines don't require a free
   tier (rejections.md, Myths).
 
+## When the app has a free tier
+
+The chain one owner asked for (flows lessons, Pip, Dec 2026): a clear X at the top left of the paywall, then the
+one-time offer, then the offer's own X, then the free tier's page (what it includes, what the paid plan adds, one
+button to continue free), then a small welcome card that says they're on the free plan. Nothing on the paywall links
+the free tier, and its Terms and Privacy links sit at its very foot. At a free limit the upgrade sheet opens at once,
+and every lock opens that same sheet. Closing the paywall into an offer is the trigger R46 was rejected for: cite R46 to
+the owner before building it, and say in the review notes how the free tier is reached.
+
 ## Never
 
 - Laurels, invented reviews, "#1 app" claims you cannot prove.

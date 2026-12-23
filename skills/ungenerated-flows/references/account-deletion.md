@@ -48,3 +48,6 @@ Send the result before the analytics person is deleted, then reset.
 - A signed-out delete cleared the phone's writing before the server refused it. Refuse first.
 - Deleting without cancelling leaves people paying for an account that no longer exists. The top
   apps say it first in their delete sheet ([cancel-flow-field-study.md](cancel-flow-field-study.md)).
+- Test accounts removed straight from the database skip what this endpoint does (revoking Sign in with Apple's token,
+  deleting their files). Before review, delete them through this same endpoint with a session made by the auth
+  service's admin API, on the owner's word (`ungenerated-audit-app-review` › lessons, a fresh start before review).

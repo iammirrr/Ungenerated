@@ -57,6 +57,14 @@
   week" strip. Help beneath it answers before it asks: one search, quick answers that open in place with "Did this
   help? Yes / No", guides with pictures, "Write to us" last.
 
+- **A lookup shows what was tapped.** The word as printed, then what form it is ("verb · past tense of think"), never
+  the base word swapped in silently.
+- **A camera that reads marks nothing until a tap.** It starts at 1x and zooms only on a pinch; aiming lights nothing;
+  a tap catches what is under the finger; the page after a photo stays plain; a paused view says what to do next
+  ("Paused · tap a word").
+- **Where the app's own data has no answer, the AI's answer comes by itself,** behind the one-time AI permission only,
+  never a dead "no entry" card (lessons).
+
 ## The micro screens every app needs
 
 Design these with the screens, not after; each is small, and each is where people decide whether
