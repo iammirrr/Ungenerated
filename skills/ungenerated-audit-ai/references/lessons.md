@@ -212,3 +212,14 @@ Lessons from building AI into Comma (an iOS app that helps people write short vi
 - **Mark each version alone, on people the prompt never saw.** Next to bad scripts the marker was kinder: the same users
   read 2% made up side by side and 13% alone. Write a new unseen set each time a rule changes because of the last one.
   (Comma, Dec 2026)
+- **True is not enough: a writer needs a voice, and a strict checker kills it.** A check for "anything the user never said"
+  cut every joke and left a flat list of notes. Ask instead what a stranger would now believe about the user; cut that when
+  it is false, keep the joke. (Comma, Dec 2026)
+- **Small models write better by volume, then choice.** Separate calls for raw lines, several full drafts, a reader that
+  marks guesses, and an editor that repairs the best draft beat one careful call. Deleting a guess leaves a hole; repair it.
+  (Comma, Dec 2026)
+- **Every example in a prompt shows up in the output.** Never use words from a test case as an example (it flatters the
+  score), and never a stock phrase you don't want to read in every tenth answer. (Comma, Dec 2026)
+- **When the user's own story is strong, get out of its way.** Keep one draft that is almost all their words, and drop any
+  added line that isn't better than the fact beside it. Blind side-by-side picks showed this; scores alone hid it.
+  (Comma, Dec 2026)
