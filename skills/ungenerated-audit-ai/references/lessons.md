@@ -206,3 +206,9 @@ Lessons from building AI into Comma (an iOS app that helps people write short vi
 - **A short idea needs short honest lines, not the source's word count.** Asking for "about N words like the original"
   from five words of input produced filler that sounds like content ("here's the idea behind it, in plain words").
   Drop the length target when the user gave little. (Comma, Dec 2026)
+- **Make the model name its source before each line.** Rules alone ("never invent") kept leaking. A `basis` field written
+  before every line, either the user's exact words or "general", plus "a general line never says I, my or we", cut
+  made-up claims on unseen users from 24% to 6%. Keep the field on the server. (Comma, Dec 2026)
+- **Mark each version alone, on people the prompt never saw.** Next to bad scripts the marker was kinder: the same users
+  read 2% made up side by side and 13% alone. Write a new unseen set each time a rule changes because of the last one.
+  (Comma, Dec 2026)
